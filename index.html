@@ -3,16 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Home — My Portfolio</title>
+    <title>Christian F. Dela Cruz — IT Student and Developer Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Christian F. Dela Cruz, aspiring IT professional and developer."
+      content="Portfolio of Christian F. Dela Cruz, BS Information Technology student at New Era University: projects, technical interests, education, and experience."
     />
-    <meta property="og:title" content="Home — Christian F. Dela Cruz" />
+    <meta
+      property="og:title"
+      content="Christian F. Dela Cruz — IT Student and Developer Portfolio"
+    />
     <meta
       property="og:description"
-      content="Portfolio of Christian F. Dela Cruz, aspiring IT professional and developer."
+      content="Projects, technical interests, education, and experience of Christian F. Dela Cruz, BS Information Technology student."
     />
+    <!-- TODO: og:url and og:image need the live site's absolute URL -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <link rel="stylesheet" href="css/animations.css" />
@@ -24,7 +28,7 @@
     <link rel="stylesheet" href="css/home.css" />
     <link
       rel="icon"
-      href="../assets/images/logo/pks-logo.svg"
+      href="assets/images/logo/pks-logo.svg"
       type="image/svg+xml"
     />
   </head>
@@ -77,6 +81,7 @@
         </div>
       </div>
     </header>
+
     <main id="main">
       <!-- HERO -->
       <section class="home-hero" aria-labelledby="hero-title">
@@ -86,15 +91,19 @@
             <h1 id="hero-title">Christian F. <span>Dela Cruz</span></h1>
             <p class="home-hero__lead">
               An aspiring IT professional and developer exploring technology and
-              building digital experiences.
+              building digital experiences, from desktop and mobile applications
+              to academic systems.
             </p>
             <p class="actions">
               <a class="btn" href="pages/portfolio.html"
-                >Explore My Projects
+                >View My Projects
                 <span class="arrow" aria-hidden="true">→</span></a
               >
-              <a class="btn btn--secondary" href="pages/about.html">About Me</a>
+              <a class="btn btn--secondary" href="pages/contact.html"
+                >Contact Me</a
+              >
             </p>
+            <ul class="home-social" data-social hidden></ul>
           </div>
           <div class="hh-visual reveal">
             <div class="hh-frame">
@@ -133,6 +142,13 @@
                 building digital systems and applications. I treat every project
                 as a chance to keep learning.
               </p>
+              <ul class="about-goals">
+                <li>
+                  Building software that is well structured and easy to maintain
+                </li>
+                <li>Strengthening software testing and API integration</li>
+                <li>Exploring cloud deployment and cybersecurity</li>
+              </ul>
               <a class="btn" href="pages/about.html"
                 >Discover More About Me
                 <span class="arrow" aria-hidden="true">→</span></a
@@ -256,7 +272,7 @@
                   viewBox="0 0 24 24"
                 >
                   <path
-                    d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"
+                    d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.910.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"
                   /></svg
               ></span>
               <h3>AI &amp; Machine Learning</h3>
@@ -274,8 +290,8 @@
               <p class="label">Selected work</p>
               <h2 id="proj-h">Featured projects</h2>
               <p>
-                Six systems across desktop, web, mobile, academic and management
-                work.
+                Six projects across desktop, mobile, and academic management
+                systems.
               </p>
             </div>
             <a class="btn btn--outline" href="pages/portfolio.html"
@@ -283,6 +299,7 @@
               <span class="arrow" aria-hidden="true">→</span></a
             >
           </div>
+
           <article class="showcase reveal" data-cats="Desktop Academic">
             <div class="showcase__info">
               <p class="label">Featured 01 · Desktop application</p>
@@ -334,6 +351,7 @@
                 /></div
             ></a>
           </article>
+
           <article
             class="showcase showcase--flip reveal"
             data-cats="Web Academic Management"
@@ -375,13 +393,14 @@
                 </div>
                 <img
                   src="assets/images/projects/smart-class-scheduling/login.png"
-                  alt="SchedulePro sign-in screen"
+                  alt="Smart Class Scheduling System sign-in screen"
                   width="1023"
                   height="636"
                   loading="lazy"
                 /></div
             ></a>
           </article>
+
           <div class="project-grid">
             <article class="card product reveal" data-cats="Mobile">
               <a
@@ -406,7 +425,9 @@
                 <h3>
                   <a href="projects/grabs-and-bites.html">Grabs &amp; Bites</a>
                 </h3>
-                <p>A restaurant ordering mobile app.</p>
+                <p>
+                  A restaurant ordering mobile app built with Flutter and Dart.
+                </p>
                 <ul class="chips">
                   <li>Flutter</li>
                   <li>Dart</li>
@@ -420,6 +441,7 @@
                 </p>
               </div>
             </article>
+
             <article
               class="card product reveal"
               data-cats="Academic Management"
@@ -451,8 +473,10 @@
                     >Interactive Book Borrowing &amp; Return Scheduler</a
                   >
                 </h3>
-                <p>Project description to be supplied.</p>
-                <p class="pending">Technology stack to be supplied</p>
+                <p>
+                  An academic system for scheduling book borrowing and return
+                  dates, with an interactive interface.
+                </p>
                 <p class="product__more">
                   <a
                     class="btn btn--text"
@@ -463,6 +487,7 @@
                 </p>
               </div>
             </article>
+
             <article class="card product reveal" data-cats="Management">
               <a
                 class="product__view"
@@ -489,8 +514,9 @@
                     >Human Resource Management System</a
                   >
                 </h3>
-                <p>Project description to be supplied.</p>
-                <p class="pending">Technology stack to be supplied</p>
+                <p>
+                  An academic system for managing human resource information.
+                </p>
                 <p class="product__more">
                   <a
                     class="btn btn--text"
@@ -501,6 +527,7 @@
                 </p>
               </div>
             </article>
+
             <article
               class="card product reveal"
               data-cats="Academic Management"
@@ -529,8 +556,10 @@
                     >Library Management System</a
                   >
                 </h3>
-                <p>Project description to be supplied.</p>
-                <p class="pending">Technology stack to be supplied</p>
+                <p>
+                  An academic system for managing library books and their
+                  records.
+                </p>
                 <p class="product__more">
                   <a
                     class="btn btn--text"
@@ -545,14 +574,14 @@
         </div>
       </section>
 
-      <!-- SKILLS PREVIEW -->
+      <!-- TECHNOLOGY STACK -->
       <section class="h-sec h-tint" aria-labelledby="stack-h">
         <div class="wrap">
           <div class="sec-head reveal">
             <div>
               <p class="label">Technology stack</p>
               <h2 id="stack-h">Tools I work with</h2>
-              <p>A selection from my skills list.</p>
+              <p>A selection from my skills list, grouped by how I use them.</p>
             </div>
             <a class="btn btn--outline" href="pages/skills.html"
               >Explore All Skills
@@ -822,18 +851,16 @@
         <div class="wrap">
           <div class="paper reveal">
             <div class="paper__text">
-              <p class="label">Research publication</p>
+              <p class="label">Academic publication</p>
               <h2 id="pks-h">PKS Publication</h2>
               <p class="paper__by">
                 Christian F. Dela Cruz · New Era University
               </p>
-              <h3>Overview</h3>
+              <h3>My academic and technical journey</h3>
               <p>
-                An academic and technical publication about my indexing system.
-              </p>
-              <p class="empty">
-                Placeholder: the official title and abstract will appear here
-                once added.
+                A collection of my academic works, technical studies, system
+                documentation, and programming-related outputs, reflecting my
+                learning in Information Technology.
               </p>
               <a class="btn" href="publications/pks/index.html"
                 >View Publication Page
@@ -851,48 +878,92 @@
                   loading="lazy"
                 /><em>Christian F. Dela Cruz</em>
               </div>
-              <figcaption>Temporary cover preview</figcaption>
+              <figcaption>Cover preview</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <!-- TECHNICAL BLOG -->
-      <section class="h-sec h-tint" aria-labelledby="blog-h">
+      <!-- TECHNICAL KNOWLEDGE HUB -->
+      <section class="h-sec h-tint" aria-labelledby="hub-h">
         <div class="wrap">
           <div class="sec-head reveal">
             <div>
-              <p class="label">Technical blog</p>
-              <h2 id="blog-h">Notes from what I’m learning</h2>
+              <p class="label">Technical knowledge hub</p>
+              <h2 id="hub-h">Six areas I study and write about</h2>
+              <p>
+                Programming, databases, system development, IT fundamentals, and
+                academic and personal learning, with code examples in Python,
+                SQL, and JavaScript.
+              </p>
             </div>
             <a class="btn btn--outline" href="pages/blog.html"
-              >Explore Technical Blog
+              >Explore Technical Knowledge Hub
               <span class="arrow" aria-hidden="true">→</span></a
             >
           </div>
-          <div class="blog-grid">
-            <div class="doc reveal">
-              <div class="doc__bar" aria-hidden="true">
-                <i></i><i></i><i></i><span>articles/</span>
-              </div>
-              <div class="doc__body">
-                <p class="label">Coming soon</p>
-                <h3>No articles published yet</h3>
-                <p>The first article will be featured here.</p>
-              </div>
-            </div>
-            <div class="reveal">
-              <h3>Planned categories</h3>
-              <ul class="chips">
-                <li>Programming &amp; Development</li>
-                <li>Database Management</li>
-                <li>System Development</li>
-                <li>Information Technology</li>
-                <li>Academic Experiences</li>
-                <li>Personal Insights</li>
-              </ul>
-            </div>
-          </div>
+          <ul class="hub-grid">
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-programming">
+                <span class="hub-card__num" aria-hidden="true">01</span>
+                <h3>Programming &amp; Development</h3>
+                <p>
+                  Variables, control flow, functions, object-oriented design,
+                  and debugging.
+                </p>
+              </a>
+            </li>
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-database">
+                <span class="hub-card__num" aria-hidden="true">02</span>
+                <h3>Database Management</h3>
+                <p>
+                  Relational concepts, SQL queries, keys, relationships, and
+                  CRUD operations.
+                </p>
+              </a>
+            </li>
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-systems">
+                <span class="hub-card__num" aria-hidden="true">03</span>
+                <h3>System Development</h3>
+                <p>
+                  Requirements, system design, frontend and backend work, and
+                  testing.
+                </p>
+              </a>
+            </li>
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-it">
+                <span class="hub-card__num" aria-hidden="true">04</span>
+                <h3>Information Technology</h3>
+                <p>
+                  Operating systems, networking, cybersecurity, cloud computing,
+                  and emerging technology.
+                </p>
+              </a>
+            </li>
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-academic">
+                <span class="hub-card__num" aria-hidden="true">05</span>
+                <h3>Academic Experiences</h3>
+                <p>
+                  Coursework, academic projects, system documentation, and
+                  diagrams.
+                </p>
+              </a>
+            </li>
+            <li class="reveal">
+              <a class="hub-card" href="pages/blog.html#t-insights">
+                <span class="hub-card__num" aria-hidden="true">06</span>
+                <h3>Personal Insights</h3>
+                <p>
+                  Learning programming, technical challenges, and lessons from
+                  development.
+                </p>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -918,70 +989,80 @@
               </li>
               <li>
                 <strong>Valley High Academy, Inc.</strong><span>TVL-ICT</span
-                ><span>2022–2024</span>
+                ><span
+                  >2022–2024 · J.P Rizal St. Manggahan, Rodriguez, Philippines ·
+                  Completed</span
+                >
               </li>
             </ol>
-            <ul class="cert-grid">
-              <li class="reveal">
-                <strong>NoSQL and DBaaS 101</strong
-                ><small>IBM via Cognitive Class · April 20, 2026</small
-                ><a
-                  class="btn btn--text"
-                  href="https://courses.cognitiveclass.ai/certificates/bffd399669574c3ab0ae179767fa5650"
-                  target="_blank"
-                  rel="noopener"
-                  >View certificate
-                  <span class="arrow" aria-hidden="true">↗</span
-                  ><span class="sr-only"
-                    >: NoSQL and DBaaS 101, opens in a new tab</span
-                  ></a
-                >
-              </li>
-              <li class="reveal">
-                <strong>UI UX Design Introduction</strong
-                ><small>Mind Luster</small
-                ><a
-                  class="btn btn--text"
-                  href="https://www.mindluster.com/student/certificate/d9990b93"
-                  target="_blank"
-                  rel="noopener"
-                  >View certificate
-                  <span class="arrow" aria-hidden="true">↗</span
-                  ><span class="sr-only"
-                    >: UI UX Design Introduction, opens in a new tab</span
-                  ></a
-                >
-              </li>
-              <li class="reveal">
-                <strong>UX Design for Web Developers</strong
-                ><small>Mind Luster</small
-                ><a
-                  class="btn btn--text"
-                  href="https://www.mindluster.com/student/certificate/fc02a2c0"
-                  target="_blank"
-                  rel="noopener"
-                  >View certificate
-                  <span class="arrow" aria-hidden="true">↗</span
-                  ><span class="sr-only"
-                    >: UX Design for Web Developers, opens in a new tab</span
-                  ></a
-                >
-              </li>
-              <li class="reveal">
-                <strong>Data Analytics with AI</strong><small>Sololearn</small
-                ><a
-                  class="btn btn--text"
-                  href="https://www.sololearn.com/en/certificates/CC-QVIBYLH0"
-                  target="_blank"
-                  rel="noopener"
-                  >View certificate
-                  <span class="arrow" aria-hidden="true">↗</span
-                  ><span class="sr-only"
-                    >: Data Analytics with AI, opens in a new tab</span
-                  ></a
-                >
-              </li>
-            </ul>
+            <div>
+              <p class="edu-note reveal">
+                Showing 4 of my 12 online course certificates. The full set,
+                with previews, is on the Education page.
+              </p>
+              <ul class="cert-grid">
+                <li class="reveal">
+                  <strong>NoSQL and DBaaS 101</strong
+                  ><small>IBM via Cognitive Class · April 20, 2026</small
+                  ><a
+                    class="btn btn--text"
+                    href="https://courses.cognitiveclass.ai/certificates/bffd399669574c3ab0ae179767fa5650"
+                    target="_blank"
+                    rel="noopener"
+                    >View certificate
+                    <span class="arrow" aria-hidden="true">↗</span
+                    ><span class="sr-only"
+                      >: NoSQL and DBaaS 101, opens in a new tab</span
+                    ></a
+                  >
+                </li>
+                <li class="reveal">
+                  <strong>UI UX Design Introduction</strong
+                  ><small>Mind Luster · November 22, 2025</small
+                  ><a
+                    class="btn btn--text"
+                    href="https://www.mindluster.com/student/certificate/d9990b93"
+                    target="_blank"
+                    rel="noopener"
+                    >View certificate
+                    <span class="arrow" aria-hidden="true">↗</span
+                    ><span class="sr-only"
+                      >: UI UX Design Introduction, opens in a new tab</span
+                    ></a
+                  >
+                </li>
+                <li class="reveal">
+                  <strong>UX Design for Web Developers</strong
+                  ><small>Mind Luster · November 22, 2025</small
+                  ><a
+                    class="btn btn--text"
+                    href="https://www.mindluster.com/student/certificate/fc02a2c0"
+                    target="_blank"
+                    rel="noopener"
+                    >View certificate
+                    <span class="arrow" aria-hidden="true">↗</span
+                    ><span class="sr-only"
+                      >: UX Design for Web Developers, opens in a new tab</span
+                    ></a
+                  >
+                </li>
+                <li class="reveal">
+                  <strong>Data Analytics with AI</strong
+                  ><small>Sololearn · March 30, 2026</small
+                  ><a
+                    class="btn btn--text"
+                    href="https://www.sololearn.com/en/certificates/CC-QVIBYLH0"
+                    target="_blank"
+                    rel="noopener"
+                    >View certificate
+                    <span class="arrow" aria-hidden="true">↗</span
+                    ><span class="sr-only"
+                      >: Data Analytics with AI, opens in a new tab</span
+                    ></a
+                  >
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -991,7 +1072,7 @@
         <div class="wrap">
           <div class="sec-head reveal">
             <div>
-              <p class="label">Professional development</p>
+              <p class="label">Experience</p>
               <h2 id="exp-h">Experience so far</h2>
               <p>Academic and project experience, not formal employment.</p>
             </div>
@@ -1004,18 +1085,24 @@
             <li class="reveal">
               <p class="label">Project development</p>
               <h3>Academic and personal system projects</h3>
-              <p>Desktop, web, mobile and management systems.</p>
+              <p>
+                Desktop, mobile, and management systems, with case studies for
+                each.
+              </p>
             </li>
             <li class="reveal">
               <p class="label">Technical learning</p>
-              <h3>Four online certificates</h3>
-              <p>UI/UX design, data analytics and NoSQL databases.</p>
+              <h3>Twelve online course certificates</h3>
+              <p>
+                UI/UX and web design, databases and cloud, and data analytics.
+              </p>
             </li>
             <li class="reveal">
-              <p class="label">Research</p>
+              <p class="label">Academic works</p>
               <h3>PKS Publication</h3>
               <p>
-                A publication page for my indexing system is in preparation.
+                Academic and technical outputs collected on one publication
+                page.
               </p>
             </li>
           </ol>
@@ -1034,15 +1121,24 @@
             <a class="btn" href="pages/contact.html"
               >Contact Me <span class="arrow" aria-hidden="true">→</span></a
             >
-            <ul class="cta-social" hidden></ul>
+            <ul class="home-social cta-social" data-social hidden></ul>
           </div>
         </div>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="wrap">
         <div class="foot-grid">
           <div>
+            <img
+              class="foot-pks"
+              src="assets/images/logo/pks-logo.svg"
+              alt="PKS logo"
+              width="40"
+              height="40"
+              onerror="this.remove()"
+            />
             <a class="brand" href="index.html"
               ><span class="brand__mark" aria-hidden="true">CD</span
               ><span>My Portfolio</span></a
@@ -1085,8 +1181,38 @@
       </div>
     </footer>
     <a class="to-top" href="#main" hidden>Back to top</a>
+
     <script src="js/config.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/home.js" defer></script>
+    <script>
+      // Fills the social link lists from js/config.js. Each list stays hidden when no link is set.
+      document.addEventListener("DOMContentLoaded", function () {
+        var cfg = window.SITE_CONFIG || {};
+        var labels = {
+          email: "Email",
+          linkedin: "LinkedIn",
+          facebook: "Facebook",
+          github: "GitHub",
+        };
+        document.querySelectorAll("[data-social]").forEach(function (list) {
+          Object.keys(labels).forEach(function (key) {
+            if (!cfg[key]) return;
+            var li = document.createElement("li");
+            var a = document.createElement("a");
+            a.className = "home-social__link";
+            a.href = key === "email" ? "mailto:" + cfg[key] : cfg[key];
+            a.textContent = labels[key];
+            if (key !== "email") {
+              a.target = "_blank";
+              a.rel = "noopener";
+            }
+            li.appendChild(a);
+            list.appendChild(li);
+          });
+          list.hidden = list.children.length === 0;
+        });
+      });
+    </script>
   </body>
 </html>

@@ -824,3 +824,186 @@
     width: 100%;
   }
 }
+
+/* ---------- Home enhancements ---------- */
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Profile image: soft gradient glow behind the frame */
+.hh-frame {
+  position: relative;
+  isolation: isolate;
+}
+.hh-frame::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #1769e8, #22c7e8 60%, #258bff);
+  opacity: 0.35;
+  filter: blur(18px);
+}
+.hh-frame__photo {
+  position: relative;
+  z-index: 1;
+}
+
+/* Social links in the hero and the closing section */
+.home-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.home-social__link {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    border-color 0.25s,
+    color 0.25s,
+    transform 0.25s;
+}
+.home-social__link:hover {
+  border-color: #258bff;
+  color: #1769e8;
+  transform: translateY(-2px);
+}
+.home-social__link:focus-visible {
+  outline: 2px solid #22c7e8;
+  outline-offset: 3px;
+}
+.cta-social {
+  justify-content: center;
+}
+
+/* About: goals list */
+.about-goals {
+  display: grid;
+  gap: 0.6rem;
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.about-goals li {
+  position: relative;
+  padding-left: 1.4rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.about-goals li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #1769e8, #22c7e8);
+}
+
+/* Technical knowledge hub cards */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hub-grid > li {
+  display: flex;
+}
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform 0.35s var(--ease, ease),
+    border-color 0.3s,
+    box-shadow 0.35s;
+}
+.hub-card:hover {
+  transform: translateY(-4px);
+  border-color: #258bff;
+  box-shadow: 0 18px 40px -24px rgb(23 105 232 / 0.5);
+}
+.hub-card:focus-visible {
+  outline: 2px solid #22c7e8;
+  outline-offset: 3px;
+}
+.hub-card__num {
+  font:
+    700 0.72rem ui-monospace,
+    Consolas,
+    monospace;
+  letter-spacing: 0.1em;
+  color: var(--link);
+}
+.hub-card h3 {
+  margin: 0.45rem 0 0.4rem;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.hub-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+@media (max-width: 900px) {
+  .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .hub-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hub-card,
+  .home-social__link {
+    transition: none;
+  }
+  .hub-card:hover,
+  .home-social__link:hover {
+    transform: none;
+  }
+}
+
+/* Education: count note */
+.edu-note {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+/* Footer: PKS logo above the brand */
+.foot-pks {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.75rem;
+}

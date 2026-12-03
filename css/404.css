@@ -1,0 +1,317 @@
+/* 404 page only. Uses the shared --hero-* theme tokens from premium.css. */
+.page-404 {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.page-404 main {
+  flex: 1;
+  display: grid;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--hero-text);
+  background: var(--hero-bg);
+}
+.page-404 main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  opacity: 0.75;
+  background-image:
+    linear-gradient(var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 70% 70% at 50% 40%,
+    #000 15%,
+    transparent
+  );
+  mask-image: radial-gradient(
+    ellipse 70% 70% at 50% 40%,
+    #000 15%,
+    transparent
+  );
+}
+.page-404 main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(32rem 24rem at 50% 25%, var(--hero-glow), transparent 70%),
+    radial-gradient(45rem 15rem at 20% 105%, var(--hero-glow2), transparent 70%);
+}
+.page-404 main:focus {
+  outline: 0;
+}
+
+.e404 {
+  align-self: center;
+  width: min(100% - 2rem, 56rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 3vh, 3rem) 0;
+  text-align: center;
+}
+.e404__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 44rem, 74vh * 1.2);
+  min-width: min(100%, 18rem);
+  margin: 0 auto 0.5rem;
+  aspect-ratio: 800/360;
+}
+.e404__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  fill: none;
+  stroke: var(--hero-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: translate 0.4s ease-out;
+}
+.e404__portal {
+  stroke: var(--hero-line);
+}
+.e404__portal .dash {
+  stroke-dasharray: 3 14;
+  opacity: 0.9;
+}
+.e404__art .path {
+  stroke-dasharray: 9 7;
+  opacity: 0.7;
+}
+.e404__art .spark {
+  opacity: 0.8;
+}
+.e404__art .node {
+  fill: var(--hero-bg);
+}
+.e404__art .float {
+  opacity: 0.55;
+}
+.site .e404__code {
+  position: relative;
+  margin: 0;
+  font-size: clamp(6.5rem, min(28vw, 28vh), 14rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  padding-right: 0.06em;
+  background: linear-gradient(120deg, #1d4ed8 15%, #2563eb 45%, #0891b2 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 14px 30px rgb(37 99 235/0.28));
+}
+:root[data-theme="dark"] .site .e404__code {
+  background-image: linear-gradient(
+    120deg,
+    #f8fafc 5%,
+    #60a5fa 45%,
+    #22d3ee 90%
+  );
+  filter: drop-shadow(0 0 34px rgb(37 99 235/0.55));
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.site .e404__label {
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--hero-accent);
+}
+.site .e404 h1 {
+  font-size: clamp(1.65rem, 4.2vw, 2.75rem);
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+.e404__text {
+  max-width: 34rem;
+  margin: 0 auto;
+  color: var(--hero-soft);
+  font-size: 1.075rem;
+}
+.e404__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+.site .e404__actions .btn {
+  min-height: 3.25rem;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+}
+.site .e404__actions .btn--outline {
+  border-color: #8fa8d4;
+  color: var(--hero-text);
+}
+:root[data-theme="dark"] .site .e404__actions .btn--outline {
+  border-color: #46598a;
+}
+.e-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease;
+}
+.btn:hover .e-icon {
+  transform: translateY(-2px);
+}
+
+.e404__nav {
+  margin-top: 1.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--hero-line);
+}
+.e404__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site .e404__nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  color: var(--hero-muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition:
+    color 0.18s,
+    background-color 0.18s;
+}
+.site .e404__nav a:hover {
+  color: var(--hero-accent);
+  background: var(--glass);
+}
+
+.page-404 .site-footer--compact {
+  padding: 1.25rem 0;
+  font-size: 0.85rem;
+}
+.site-footer--compact .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  text-align: center;
+}
+.site-footer--compact p {
+  margin: 0;
+}
+.site-footer--compact .foot-social {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .e404__code {
+    animation: e-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .e404__label,
+  .e404 h1,
+  .e404__text,
+  .e404__actions,
+  .e404__nav {
+    animation: e-fade 0.6s ease both;
+  }
+  .e404__label {
+    animation-delay: 0.15s;
+  }
+  .e404 h1 {
+    animation-delay: 0.22s;
+  }
+  .e404__text {
+    animation-delay: 0.3s;
+  }
+  .e404__actions {
+    animation-delay: 0.38s;
+  }
+  .e404__nav {
+    animation-delay: 0.46s;
+  }
+  .e404__art .float {
+    animation: e-float 7s ease-in-out infinite;
+  }
+  .e404__art .f2 {
+    animation-delay: -2s;
+  }
+  .e404__art .f3 {
+    animation-delay: -4s;
+  }
+  .e404__art .spark {
+    animation: e-pulse 3s ease-in-out infinite;
+  }
+  .e404__portal .dash {
+    animation: e-orbit 24s linear infinite;
+  }
+}
+@keyframes e-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+}
+@keyframes e-fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes e-float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes e-pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes e-orbit {
+  to {
+    stroke-dashoffset: -170;
+  }
+}
+
+@media (max-width: 600px) {
+  .e404__stage {
+    aspect-ratio: 1/0.72;
+  }
+  .e404__art {
+    width: 150%;
+    left: -25%;
+  }
+  .e404__actions {
+    display: grid;
+  }
+}

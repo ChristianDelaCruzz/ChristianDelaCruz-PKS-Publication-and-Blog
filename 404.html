@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- A 404 can be served at any depth, so paths resolve from the site root.
+     Hosting in a sub-folder? Change "/" to "/folder-name/". -->
+    <base href="/" />
+    <script>
+      if (location.protocol === "file:")
+        document.querySelector("base").remove();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>404 — Page Not Found | My Portfolio</title>
+    <meta
+      name="description"
+      content="The page you requested could not be found."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/premium.css" />
+    <link rel="stylesheet" href="css/404.css" />
+  </head>
+  <body class="site page-404">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="index.html">Home</a><a href="pages/about.html">About Me</a
+          ><a href="pages/skills.html">Skills</a
+          ><a href="pages/portfolio.html">Portfolio</a
+          ><a href="publications/pks/index.html">PKS Publication</a
+          ><a href="pages/blog.html">Technical Blog</a
+          ><a href="pages/education.html">Education</a
+          ><a href="pages/experience.html">Experience</a
+          ><a href="pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="e404" aria-labelledby="e404-title">
+        <div class="e404__stage">
+          <svg
+            class="e404__art"
+            viewBox="0 0 800 360"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <g class="e404__portal">
+              <ellipse cx="400" cy="180" rx="250" ry="150" />
+              <ellipse class="dash" cx="400" cy="180" rx="295" ry="172" />
+            </g>
+            <!-- a connection that breaks before it arrives -->
+            <path class="path" d="M0 300 H45 L85 260 H125" />
+            <path class="path" d="M675 110 H715 L755 70 H800" />
+            <path
+              class="spark"
+              d="M135 252l11-11M138 264h15M126 247v-15M665 118l-11 11M662 106h-15M674 123v15"
+            />
+            <g class="node">
+              <circle cx="6" cy="300" r="6" />
+              <circle cx="125" cy="260" r="6" />
+              <circle cx="675" cy="110" r="6" />
+              <circle cx="794" cy="70" r="6" />
+            </g>
+            <g class="float f1">
+              <rect x="105" y="70" width="34" height="34" rx="8" />
+            </g>
+            <g class="float f2"><path d="M690 262l24 42h-48z" /></g>
+            <g class="float f3"><circle cx="560" cy="35" r="12" /></g>
+          </svg>
+          <p class="e404__code"><span class="sr-only">Error </span>404</p>
+        </div>
+        <p class="e404__label">Lost in the digital space</p>
+        <h1 id="e404-title">Oops! You’ve Lost Your Way.</h1>
+        <p class="e404__text">
+          The page you’re looking for may have moved, been removed, or no longer
+          exists. Let’s help you find your way back.
+        </p>
+        <div class="e404__actions">
+          <a class="btn" href="index.html"
+            ><svg
+              class="e-icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M3 11 12 4l9 7M5.5 9.5V20h13V9.5M10 20v-6h4v6" />
+            </svg>
+            Back to Homepage</a
+          >
+          <a class="btn btn--outline" href="pages/portfolio.html"
+            ><svg
+              class="e-icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" />
+            </svg>
+            Explore My Projects</a
+          >
+        </div>
+        <nav class="e404__nav" aria-label="Quick links">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About Me</a></li>
+            <li><a href="pages/portfolio.html">Portfolio</a></li>
+            <li><a href="pages/skills.html">Skills &amp; Expertise</a></li>
+            <li><a href="pages/contact.html">Contact Me</a></li>
+          </ul>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="site-footer site-footer--compact">
+      <div class="wrap">
+        <p>© 2026 Christian F. Dela Cruz · My Portfolio</p>
+        <ul class="foot-social" hidden></ul>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="js/config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/404.js" defer></script>
+  </body>
+</html>

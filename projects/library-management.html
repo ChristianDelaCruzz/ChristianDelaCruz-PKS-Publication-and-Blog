@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Library Management System — My Portfolio</title>
+    <meta
+      name="description"
+      content="Library Management System, a project by Christian F. Dela Cruz."
+    />
+    <meta
+      property="og:title"
+      content="Library Management System — Christian F. Dela Cruz"
+    />
+    <meta
+      property="og:description"
+      content="Library Management System, a project by Christian F. Dela Cruz."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body class="site case-page case-library-management">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html" aria-current="page">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head pf-hero">
+        <div class="wrap pf-hero__grid">
+          <div>
+            <p class="label">Academic · Management</p>
+            <h1>Library Management System</h1>
+            <p>
+              A web-based library visitor registration and monitoring system
+              developed for NEU Library. It allows visitors to register,
+              authenticate, select their purpose of visit, and access the
+              library system while providing administrators with tools to
+              monitor visitor activity and manage access restrictions.
+            </p>
+
+            <div class="actions">
+              <a class="btn" href="#gallery">View screenshots</a
+              ><a class="btn btn--secondary" href="../pages/portfolio.html"
+                >All projects</a
+              >
+            </div>
+          </div>
+          <div class="pf-hero__media">
+            <div class="pf-window">
+              <div class="pf-window__bar" aria-hidden="true">
+                <i></i><i></i><i></i><span>Library Management System</span>
+              </div>
+              <a
+                class="pf-shot"
+                href="../assets/images/projects/library-management/login.png"
+                data-shot="library-management"
+                data-caption="NEU Library visitor log sign-in screen"
+                aria-label="Enlarge screenshot: NEU Library visitor log sign-in screen"
+                ><img
+                  src="../assets/images/projects/library-management/login.png"
+                  alt="NEU Library visitor log sign-in screen"
+                  width="1023"
+                  height="599"
+                /><span class="pf-zoom" aria-hidden="true">Enlarge ⤢</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap case">
+        <nav class="case__nav" aria-label="Case study sections">
+          <a href="#overview">Project Overview</a
+          ><a href="#introduction">Introduction</a
+          ><a href="#problem">Problem Statement</a
+          ><a href="#objectives">Objectives</a
+          ><a href="#stack">Technology Stack</a
+          ><a href="#features">Implemented Features</a
+          ><a href="#gallery">Screenshots</a
+          ><a href="#architecture">Architecture or Workflow</a
+          ><a href="#challenges">Challenges and Solutions</a
+          ><a href="#outcomes">Project Outcomes</a
+          ><a href="#links">Repository and Demo</a>
+        </nav>
+        <div>
+          <section id="overview" class="case__sec">
+            <h2>Project Overview</h2>
+            <p>
+              The NEU Library Management System is a web-based application
+              designed to simplify visitor registration and provide a
+              centralized platform for monitoring library activity. Visitors can
+              create accounts through Google Sign-Up or regular email and
+              password registration, provide their academic information, and
+              select their purpose of visit.
+            </p>
+
+            <p>
+              The administrator dashboard provides an overview of visitor
+              traffic, purpose distribution, and live visitors. It also allows
+              administrators to block or unblock visitor accounts to manage
+              access to the system.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Category</dt>
+                <dd>Academic · Web Application · Visitor Management</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="introduction" class="case__sec">
+            <h2>Introduction</h2>
+            <p>
+              Libraries serve students, faculty members, and other visitors who
+              access different facilities and services throughout the day.
+              Keeping track of visitor information and understanding the reasons
+              for library visits can help support better monitoring and
+              administrative decision-making.
+            </p>
+            <p>
+              The NEU Library Management System was developed to provide a
+              digital platform for collecting visitor information and recording
+              their selected purposes of visit. Instead of relying entirely on
+              manual visitor registration, the system provides an online
+              registration and authentication process.
+            </p>
+            <p>
+              It also includes an administrator dashboard with visitor
+              monitoring tools, allowing authorized administrators to view
+              visitor activity and manage access restrictions.
+            </p>
+          </section>
+          <section id="problem" class="case__sec">
+            <h2>Problem Statement</h2>
+            <p>
+              Manual visitor registration and monitoring can make it difficult
+              to organize visitor information and obtain a clear overview of
+              library activity. Administrators may also find it challenging to
+              monitor visitor purposes and manage access restrictions through a
+              traditional process.
+            </p>
+            <p>
+              Without a centralized digital platform, organizing visitor records
+              and understanding visitor activity can require additional
+              administrative effort.
+            </p>
+            <p>
+              The system addresses these concerns by providing digital visitor
+              registration, purpose-of-visit selection, account authentication,
+              and an administrator dashboard for monitoring visitor activity.
+            </p>
+          </section>
+          <section id="objectives" class="case__sec">
+            <h2>Objectives</h2>
+            <ul>
+              <li>
+                Develop a web-based platform for NEU Library visitor
+                registration and account authentication.
+              </li>
+              <li>
+                Allow visitors to provide their personal and academic
+                information during registration.
+              </li>
+              <li>
+                Provide visitors with different purposes of visit to select when
+                accessing the system.
+              </li>
+              <li>
+                Implement Google Sign-Up and regular email and password
+                registration.
+              </li>
+              <li>
+                Provide administrators with a dashboard for monitoring visitor
+                traffic, purpose distribution, and live visitors.
+              </li>
+              <li>
+                Implement visitor account blocking and unblocking to manage
+                access to the system.
+              </li>
+              <li>Provide a logout function for authenticated visitors.</li>
+            </ul>
+          </section>
+          <section id="stack" class="case__sec">
+            <h2>Technology Stack</h2>
+            <ul>
+              <li>
+                <strong>HTML</strong> – Used to structure the pages,
+                registration forms, dashboards, and other interface elements.
+              </li>
+              <li>
+                <strong>CSS</strong> – Used to style the application, including
+                layouts, forms, dashboards, and visual components.
+              </li>
+              <li>
+                <strong>JavaScript</strong> – Handles application functionality,
+                user interactions, and communication with Firebase services.
+              </li>
+              <li>
+                <strong>Firebase Authentication</strong> – Handles visitor
+                authentication through Google Sign-Up and regular email and
+                password registration.
+              </li>
+              <li>
+                <strong>Cloud Firestore</strong> – Provides the database for
+                storing and managing application information.
+              </li>
+            </ul>
+          </section>
+          <section id="features" class="case__sec">
+            <h2>Implemented Features</h2>
+
+            <h3>Visitor Features</h3>
+            <ul>
+              <li>
+                <strong>Visitor Registration:</strong> Allows visitors to
+                register by providing their full name, Student or Employee ID,
+                email address, college or department, course or program, and
+                year level.
+              </li>
+              <li>
+                <strong>Google Sign-Up:</strong> Provides an alternative
+                registration and authentication option through Google.
+              </li>
+              <li>
+                <strong>Email and Password Registration:</strong> Allows
+                visitors to create accounts using their email address and
+                password.
+              </li>
+              <li>
+                <strong>Purpose of Visit Selection:</strong> Allows visitors to
+                choose from Study, Research, Borrow Books, Return Books,
+                Internet Use, Group Study, and Record Time.
+              </li>
+              <li>
+                <strong>Visitor Login and Logout:</strong> Provides
+                authenticated access and allows visitors to end their sessions
+                through the logout function.
+              </li>
+              <li>
+                <strong>Account Access Restrictions:</strong> Prevents blocked
+                visitors from logging in and displays a message informing them
+                that their access has been blocked.
+              </li>
+            </ul>
+
+            <h3>Administrator Features</h3>
+            <ul>
+              <li>
+                <strong>Administrator Dashboard:</strong> Provides a centralized
+                view of library visitor activity.
+              </li>
+              <li>
+                <strong>Visitor Traffic:</strong> Displays visitor traffic
+                information through the administrator dashboard.
+              </li>
+              <li>
+                <strong>Purpose Distribution:</strong> Presents information
+                about the different purposes selected by visitors.
+              </li>
+              <li>
+                <strong>Live Visitors:</strong> Displays visitors currently
+                using the library.
+              </li>
+              <li>
+                <strong>Dashboard Filters:</strong> Allows administrators to
+                view dashboard information by Today, Week, or Month.
+              </li>
+              <li>
+                <strong>Block Visitors:</strong> Allows administrators to
+                restrict selected visitor accounts from accessing the system.
+              </li>
+              <li>
+                <strong>Unblock Visitors:</strong> Allows administrators to
+                restore access to previously blocked visitor accounts.
+              </li>
+            </ul>
+          </section>
+
+          <section id="gallery" class="case__sec">
+            <h2>Screenshots</h2>
+            <div class="viewer" data-viewer>
+              <ul class="viewer__data" hidden>
+                <!-- Existing Login Screenshot -->
+                <li
+                  data-src="../assets/images/projects/library-management/login.png"
+                  data-group="Login"
+                  data-caption="NEU Library visitor log sign-in screen"
+                  data-w="1023"
+                  data-h="599"
+                ></li>
+
+                <!-- Admin Dashboard -->
+                <li
+                  data-src="../assets/images/projects/library-management/screenshots/admin-dashboard.png"
+                  data-group="Admin Dashboard"
+                  data-caption="NEU Library administrator dashboard"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <!-- Admin Login -->
+                <li
+                  data-src="../assets/images/projects/library-management/screenshots/admin-logn.png"
+                  data-group="Admin Login"
+                  data-caption="NEU Library administrator login screen"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <!-- User Dashboard -->
+                <li
+                  data-src="../assets/images/projects/library-management/screenshots/dashboard.png"
+                  data-group="Dashboard"
+                  data-caption="NEU Library main dashboard"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+              </ul>
+
+              <noscript>
+                <img
+                  src="../assets/images/projects/library-management/login.png"
+                  alt="NEU Library visitor log sign-in screen"
+                  width="1023"
+                  height="599"
+                />
+              </noscript>
+            </div>
+          </section>
+          <section id="architecture" class="case__sec">
+            <h2>Architecture or Workflow</h2>
+
+            <p>
+              The application follows a web-based client and backend services
+              approach. HTML, CSS, and JavaScript provide the user interface and
+              application functionality, while Firebase Authentication and Cloud
+              Firestore support authentication and database operations.
+            </p>
+
+            <h3>Visitor Workflow</h3>
+            <ol>
+              <li>The visitor opens the NEU Library application.</li>
+              <li>
+                The visitor provides the required personal and academic
+                information during registration.
+              </li>
+              <li>
+                The visitor registers using Google Sign-Up or regular email and
+                password registration.
+              </li>
+              <li>The visitor accesses the system through authentication.</li>
+              <li>
+                The visitor selects their purpose of visit from the available
+                options.
+              </li>
+              <li>
+                The visitor can use the available application features and log
+                out when finished.
+              </li>
+            </ol>
+
+            <h3>Administrator Workflow</h3>
+            <ol>
+              <li>The administrator accesses the administrator dashboard.</li>
+              <li>
+                The administrator views visitor traffic, purpose distribution,
+                and live visitor information.
+              </li>
+              <li>
+                The administrator selects a dashboard period: Today, Week, or
+                Month.
+              </li>
+              <li>
+                The administrator can block or unblock visitor accounts when
+                necessary.
+              </li>
+            </ol>
+          </section>
+          <section id="challenges" class="case__sec">
+            <h2>Challenges and Solutions</h2>
+
+            <ul>
+              <li>
+                <strong>Visitor Information Management:</strong>
+                Organizing visitor information required a structured
+                registration process. This was addressed by providing dedicated
+                fields for personal and academic information.
+              </li>
+              <li>
+                <strong>Authentication Integration:</strong>
+                Supporting different registration methods required
+                authentication integration. Firebase Authentication was used to
+                support Google Sign-Up and email and password registration.
+              </li>
+              <li>
+                <strong>Visitor Activity Monitoring:</strong>
+                Presenting visitor activity in an organized way required a
+                centralized dashboard. Dashboard sections were implemented for
+                visitor traffic, purpose distribution, and live visitors.
+              </li>
+              <li>
+                <strong>Access Management:</strong>
+                Managing restricted accounts required an administrator control.
+                Blocking and unblocking functionality was implemented to manage
+                visitor access.
+              </li>
+            </ul>
+          </section>
+          <section id="outcomes" class="case__sec">
+            <h2>Project Outcomes</h2>
+
+            <p>
+              The project resulted in a web-based visitor registration and
+              monitoring application for NEU Library. It provides visitors with
+              registration options, account authentication, and purpose-of-visit
+              selection through a centralized platform.
+            </p>
+
+            <p>
+              The administrator dashboard brings together visitor traffic
+              information, purpose distribution, and live visitor monitoring.
+              Its blocking and unblocking functionality also provides
+              administrators with a way to manage visitor access.
+            </p>
+
+            <p>
+              Through the integration of HTML, CSS, JavaScript, Firebase
+              Authentication, and Cloud Firestore, the project demonstrates the
+              development of a web application that combines user
+              authentication, database services, and administrative monitoring
+              features.
+            </p>
+          </section>
+          <section id="links" class="case__sec">
+            <h2>Repository and Demo</h2>
+            <p>
+              The project repository and live demonstration are currently
+              unavailable.
+            </p>
+          </section>
+          <nav class="pf-pager" aria-label="More projects">
+            <a href="human-resource-management.html"
+              ><span>← Previous project</span
+              ><strong>Human Resource Management System</strong></a
+            ><a href="vybora.html"
+              ><span>Next project →</span><strong>VyBora</strong></a
+            >
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

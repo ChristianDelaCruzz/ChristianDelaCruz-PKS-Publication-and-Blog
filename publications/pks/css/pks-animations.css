@@ -1,0 +1,22 @@
+@media (prefers-reduced-motion: no-preference) {
+  .pks-js .pks-reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+  .pks-js .pks-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .pks,
+  .pks * {
+    transition: none !important;
+  }
+}

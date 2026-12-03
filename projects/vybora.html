@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VyBora — My Portfolio</title>
+    <meta
+      name="description"
+      content="A media and entertainment desktop application."
+    />
+    <meta property="og:title" content="VyBora — Christian F. Dela Cruz" />
+    <meta
+      property="og:description"
+      content="A media and entertainment desktop application."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body class="site case-page case-vybora">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html" aria-current="page">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head pf-hero">
+        <div class="wrap pf-hero__grid">
+          <div>
+            <p class="label">Desktop application</p>
+            <h1>VyBora</h1>
+            <p>
+              VyBora is a desktop media and entertainment application developed
+              with Python and PySide6. It brings media browsing, personalized
+              content management, and interactive mini-games into a unified
+              desktop experience.
+            </p>
+            <ul class="pf-stack" aria-label="Technology stack">
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#3776AB"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="m14.25.18.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"
+                  /></svg
+                ><span>Python</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#2FA84F"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.693 3.162H3.33L0 6.49v14.348h20.671L24 17.51V3.162zM12.785 18.4l-1.562.728-1.35-2.217c-.196.057-.499.09-.924.09q-2.37 0-3.305-1.276c-.622-.85-.932-2.2-.932-4.033q.002-2.76.949-4.098.945-1.34 3.288-1.341c1.562 0 2.658.441 3.28 1.333.63.883.94 2.25.94 4.098q-.002 1.828-.384 2.945c-.261.752-.679 1.325-1.268 1.718zm4.736-1.587q-1.287 0-1.766-.59-.482-.588-.483-2.232v-3.534H14.11V9.051h1.162V6.843h1.644V9.05h2.094v1.415h-2.094v3.346c0 .622.05 1.03.14 1.227.09.204.326.303.695.303l1.243-.05.073 1.326q-1.006.195-1.546.196m-8.58-9.08q-1.425-.002-1.963.94c-.352.63-.532 1.629-.532 3.011 0 1.374.172 2.364.515 2.953s1.006.892 1.98.892c.973 0 1.628-.295 1.971-.876.335-.58.507-1.57.507-2.953 0-1.39-.172-2.396-.523-3.026s-1.006-.94-1.955-.94Z"
+                  /></svg
+                ><span>PySide6</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0F80CC"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a9 9 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13 13 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22 22 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.84 1.84 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a23 23 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27 27 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a10 10 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a33 33 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"
+                  /></svg
+                ><span>SQLite</span>
+              </li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="#gallery">View screenshots</a
+              ><a class="btn btn--secondary" href="../pages/portfolio.html"
+                >All projects</a
+              >
+            </div>
+          </div>
+          <div class="pf-hero__media">
+            <div class="pf-window">
+              <div class="pf-window__bar" aria-hidden="true">
+                <i></i><i></i><i></i><span>VyBora</span>
+              </div>
+              <a
+                class="pf-shot"
+                href="../assets/images/projects/vybora/login.jpg"
+                data-shot="vybora"
+                data-caption="VyBora sign-in screen"
+                aria-label="Enlarge screenshot: VyBora sign-in screen"
+                ><img
+                  src="../assets/images/projects/vybora/login.jpg"
+                  alt="VyBora sign-in screen"
+                  width="1366"
+                  height="707"
+                /><span class="pf-zoom" aria-hidden="true">Enlarge ⤢</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap case">
+        <nav class="case__nav" aria-label="Case study sections">
+          <a href="#overview">Project Overview</a
+          ><a href="#introduction">Introduction</a
+          ><a href="#problem">Problem Statement</a
+          ><a href="#objectives">Objectives</a
+          ><a href="#stack">Technology Stack</a
+          ><a href="#features">Implemented Features</a
+          ><a href="#gallery">Screenshots</a
+          ><a href="#architecture">Architecture or Workflow</a
+          ><a href="#challenges">Challenges and Solutions</a
+          ><a href="#outcomes">Project Outcomes</a
+          ><a href="#links">Repository and Demo</a>
+        </nav>
+        <div>
+          <section id="overview" class="case__sec">
+            <h2>Project Overview</h2>
+            <p>
+              VyBora is a desktop media and entertainment application developed
+              using Python and PySide6. The application combines media browsing,
+              personalized content organization, and interactive mini-games
+              within a graphical desktop environment.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Category</dt>
+                <dd>Desktop Application</dd>
+              </div>
+              <div>
+                <dt>Domain</dt>
+                <dd>Media &amp; Entertainment</dd>
+              </div>
+              <div>
+                <dt>Programming Language</dt>
+                <dd>Python</dd>
+              </div>
+              <div>
+                <dt>GUI Framework</dt>
+                <dd>PySide6</dd>
+              </div>
+              <div>
+                <dt>Database</dt>
+                <dd>SQLite</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="introduction" class="case__sec">
+            <h2>Introduction</h2>
+            <p>
+              VyBora is a desktop application project created to explore the
+              development of an integrated media and entertainment platform. It
+              brings together different entertainment-related functions within a
+              single application, allowing users to browse media content,
+              organize personal selections, and access interactive mini-games.
+            </p>
+            <p>
+              The application was developed using Python and PySide6 for its
+              graphical user interface, with SQLite used for local data storage.
+              Through this project, the development process involved working
+              with desktop application design, database integration, user
+              interaction, and feature organization.
+            </p>
+          </section>
+          <section id="problem" class="case__sec">
+            <h2>Problem Statement</h2>
+            <p>
+              Media and entertainment applications often focus on specific
+              functions, while users may prefer having different entertainment
+              activities organized within one accessible environment. Developing
+              a desktop application that combines media-related features with
+              interactive entertainment presents a challenge in organizing its
+              interface, managing user data, and maintaining a consistent user
+              experience.
+            </p>
+            <p>
+              VyBora was developed as a project to explore how these functions
+              could be integrated into a single desktop application while
+              providing a structured interface and local data management.
+            </p>
+          </section>
+          <section id="objectives" class="case__sec">
+            <h2>Objectives</h2>
+            <p>
+              The main objective of VyBora is to develop a desktop media and
+              entertainment application that combines media-related
+              functionality and interactive entertainment in one platform.
+            </p>
+
+            <h3>Specific Objectives</h3>
+            <ul class="checks">
+              <li>
+                Develop a graphical desktop interface using Python and PySide6.
+              </li>
+              <li>
+                Implement user authentication and account-related functionality.
+              </li>
+              <li>
+                Provide media browsing and personal content organization
+                features.
+              </li>
+              <li>Integrate interactive mini-games into the application.</li>
+              <li>
+                Use SQLite for local data storage and application-related
+                records.
+              </li>
+              <li>
+                Create a consistent and accessible user experience across the
+                application's sections.
+              </li>
+            </ul>
+          </section>
+          <section id="stack" class="case__sec">
+            <h2>Technology Stack</h2>
+            <ul class="pf-stack" aria-label="Technology stack">
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#3776AB"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="m14.25.18.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"
+                  /></svg
+                ><span>Python</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#2FA84F"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.693 3.162H3.33L0 6.49v14.348h20.671L24 17.51V3.162zM12.785 18.4l-1.562.728-1.35-2.217c-.196.057-.499.09-.924.09q-2.37 0-3.305-1.276c-.622-.85-.932-2.2-.932-4.033q.002-2.76.949-4.098.945-1.34 3.288-1.341c1.562 0 2.658.441 3.28 1.333.63.883.94 2.25.94 4.098q-.002 1.828-.384 2.945c-.261.752-.679 1.325-1.268 1.718zm4.736-1.587q-1.287 0-1.766-.59-.482-.588-.483-2.232v-3.534H14.11V9.051h1.162V6.843h1.644V9.05h2.094v1.415h-2.094v3.346c0 .622.05 1.03.14 1.227.09.204.326.303.695.303l1.243-.05.073 1.326q-1.006.195-1.546.196m-8.58-9.08q-1.425-.002-1.963.94c-.352.63-.532 1.629-.532 3.011 0 1.374.172 2.364.515 2.953s1.006.892 1.98.892c.973 0 1.628-.295 1.971-.876.335-.58.507-1.57.507-2.953 0-1.39-.172-2.396-.523-3.026s-1.006-.94-1.955-.94Z"
+                  /></svg
+                ><span>PySide6</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0F80CC"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a9 9 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13 13 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22 22 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.84 1.84 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a23 23 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27 27 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a10 10 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a33 33 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"
+                  /></svg
+                ><span>SQLite</span>
+              </li>
+            </ul>
+          </section>
+          <section id="features" class="case__sec">
+            <h2>Implemented Features</h2>
+            <ul class="checks">
+              <li>Authentication</li>
+              <li>Media Browsing</li>
+              <li>Favorites Management</li>
+              <li>Playlist Management</li>
+              <li>Viewing and Playback History</li>
+              <li>Interactive Mini-Games</li>
+            </ul>
+          </section>
+          <section id="gallery" class="case__sec">
+            <h2>Screenshots</h2>
+            <div class="viewer" data-viewer>
+              <ul class="viewer__data" hidden>
+                <li
+                  data-src="../assets/images/projects/vybora/login.jpg"
+                  data-group="Login"
+                  data-caption="VyBora sign-in screen"
+                  data-w="1366"
+                  data-h="707"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/home.jpg"
+                  data-group="Home"
+                  data-caption="VyBora home dashboard"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/movies-and-tv.jpg"
+                  data-group="Movies & TV"
+                  data-caption="Movies and television browsing"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/music-and-audio.jpg"
+                  data-group="Music & Audio"
+                  data-caption="Music and audio browsing"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/favorites.jpg"
+                  data-group="Favorites"
+                  data-caption="Saved favorite content"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/playlists.jpg"
+                  data-group="Playlists"
+                  data-caption="Personalized music playlists"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/history.jpg"
+                  data-group="History"
+                  data-caption="Viewing and listening history"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/game-library.jpg"
+                  data-group="Game Library"
+                  data-caption="VyBora game library"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/popular-games.jpg"
+                  data-group="Popular Games"
+                  data-caption="Popular games collection"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/profile.jpg"
+                  data-group="Profile"
+                  data-caption="User profile page"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+                <li
+                  data-src="../assets/images/projects/vybora/screenshots/settings.jpg"
+                  data-group="Settings"
+                  data-caption="Application settings"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+              </ul>
+              <noscript
+                ><img
+                  src="../assets/images/projects/vybora/login.jpg"
+                  alt="VyBora sign-in screen"
+                  width="1366"
+                  height="707"
+              /></noscript>
+            </div>
+          </section>
+          <section id="architecture" class="case__sec">
+            <h2>Architecture or Workflow</h2>
+            <p>
+              VyBora follows a desktop application workflow in which the
+              graphical interface provides access to the application's different
+              functions. User interactions are handled through the application
+              logic, while SQLite supports local data storage for features that
+              require persistent records.
+            </p>
+
+            <ol>
+              <li>
+                The application starts and displays the appropriate interface.
+              </li>
+              <li>
+                Users access the available features through the graphical user
+                interface.
+              </li>
+              <li>
+                Application logic processes user actions and coordinates the
+                requested functionality.
+              </li>
+              <li>
+                SQLite stores and retrieves relevant local application data.
+              </li>
+              <li>
+                The interface updates to reflect the result of the user's
+                interaction.
+              </li>
+            </ol>
+          </section>
+          <section id="challenges" class="case__sec">
+            <h2>Challenges and Solutions</h2>
+
+            <h3>Desktop Interface Development</h3>
+            <p>
+              One of the development considerations was organizing the
+              application's interface so that its different functions could be
+              accessed clearly. PySide6 was used to build the graphical
+              interface and arrange the application's components.
+            </p>
+
+            <h3>Local Data Management</h3>
+            <p>
+              The application required a way to manage user-related and
+              application-related records. SQLite was used to support local data
+              storage and retrieval.
+            </p>
+
+            <h3>Feature Integration</h3>
+            <p>
+              Combining different media and entertainment functions required
+              organizing the application's components and navigation. The
+              interface was structured to provide access to the available
+              features within the same desktop environment.
+            </p>
+          </section>
+          <section id="outcomes" class="case__sec">
+            <h2>Project Outcomes</h2>
+            <p>
+              VyBora resulted in the development of a Python-based desktop
+              application that brings media and entertainment-related functions
+              together within a graphical interface.
+            </p>
+            <p>
+              The project provided practical experience in desktop application
+              development, interface design, database integration, and the
+              organization of interactive application features. It also served
+              as an opportunity to apply programming concepts in the development
+              of a functional software project.
+            </p>
+          </section>
+          <section id="links" class="case__sec">
+            <h2>Repository and Demo</h2>
+            <p>
+              The project is currently presented through its screenshots and
+              case study.
+            </p>
+            <p>
+              Repository and downloadable application links will be added when
+              they are available.
+            </p>
+          </section>
+          <nav class="pf-pager" aria-label="More projects">
+            <a href="library-management.html"
+              ><span>← Previous project</span
+              ><strong>Library Management System</strong></a
+            ><a href="smart-class-scheduling.html"
+              ><span>Next project →</span
+              ><strong>Smart Class Scheduling System</strong></a
+            >
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

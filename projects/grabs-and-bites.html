@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grabs &amp; Bites — My Portfolio</title>
+    <meta name="description" content="A restaurant ordering mobile app." />
+    <meta
+      property="og:title"
+      content="Grabs &amp; Bites — Christian F. Dela Cruz"
+    />
+    <meta
+      property="og:description"
+      content="A restaurant ordering mobile app."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body class="site case-page case-grabs-and-bites">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html" aria-current="page">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head pf-hero">
+        <div class="wrap pf-hero__grid">
+          <div>
+            <p class="label">Mobile application</p>
+            <h1>Grabs &amp; Bites</h1>
+            <p>
+              A Flutter-based restaurant ordering application that brings menu
+              browsing, cart management, checkout, and order handling into one
+              convenient mobile experience.
+            </p>
+            <ul class="pf-stack" aria-label="Technology stack">
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#1389FD"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14.314 0 2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"
+                  /></svg
+                ><span>Flutter</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0A8F9C"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M4.105 4.105S9.158 1.58 11.684.316a3.1 3.1 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105z"
+                  /></svg
+                ><span>Dart</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0F80CC"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a9 9 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13 13 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22 22 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.84 1.84 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a23 23 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27 27 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a10 10 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a33 33 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"
+                  /></svg
+                ><span>SQLite</span>
+              </li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="#gallery">View screenshots</a
+              ><a class="btn btn--secondary" href="../pages/portfolio.html"
+                >All projects</a
+              >
+            </div>
+          </div>
+          <div class="pf-hero__media">
+            <div class="pf-phone">
+              <a
+                class="pf-shot"
+                href="../assets/images/projects/grabs-and-bites/login.png"
+                data-shot="grabs-and-bites"
+                data-caption="Grabs and Bites login screen"
+                aria-label="Enlarge screenshot: Grabs and Bites login screen"
+                ><img
+                  src="../assets/images/projects/grabs-and-bites/login.png"
+                  alt="Grabs and Bites login screen"
+                  width="1023"
+                  height="635"
+                /><span class="pf-zoom" aria-hidden="true">Enlarge ⤢</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap case">
+        <nav class="case__nav" aria-label="Case study sections">
+          <a href="#overview">Project Overview</a
+          ><a href="#introduction">Introduction</a
+          ><a href="#problem">Problem Statement</a
+          ><a href="#objectives">Objectives</a
+          ><a href="#stack">Technology Stack</a
+          ><a href="#features">Implemented Features</a
+          ><a href="#gallery">Screenshots</a
+          ><a href="#architecture">Architecture or Workflow</a
+          ><a href="#challenges">Challenges and Solutions</a
+          ><a href="#outcomes">Project Outcomes</a
+          ><a href="#links">Repository and Demo</a>
+        </nav>
+        <div>
+          <section id="overview" class="case__sec">
+            <h2>Project Overview</h2>
+            <p>
+              Grabs &amp; Bites is a mobile restaurant ordering application that
+              allows users to browse menus, manage their cart, and complete
+              orders through a structured checkout experience. It also includes
+              administrative functionality for restaurant operations.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Category</dt>
+                <dd>Mobile Application</dd>
+              </div>
+              <div>
+                <dt>Framework</dt>
+                <dd>Flutter</dd>
+              </div>
+              <div>
+                <dt>Programming Language</dt>
+                <dd>Dart</dd>
+              </div>
+              <div>
+                <dt>Database</dt>
+                <dd>SQLite</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="introduction" class="case__sec">
+            <h2>Introduction</h2>
+            <p>
+              Grabs &amp; Bites is a mobile restaurant ordering application
+              developed using Flutter and Dart, with SQLite for data storage. It
+              provides users with a digital platform where they can browse
+              available food items, add selections to their cart, and proceed
+              through the checkout process.
+            </p>
+            <p>
+              The application also incorporates administrative functionality to
+              support the management side of the ordering experience. Its
+              development focuses on combining essential restaurant ordering
+              operations into an organized and accessible interface.
+            </p>
+          </section>
+
+          <section id="problem" class="case__sec">
+            <h2>Problem Statement</h2>
+            <p>
+              Traditional restaurant ordering processes can involve several
+              manual steps, from reviewing available menu items to organizing
+              customer orders. Without a centralized digital platform, managing
+              these activities may become less convenient for both customers and
+              restaurant administrators.
+            </p>
+            <p>
+              Grabs &amp; Bites addresses this by providing a mobile ordering
+              interface that organizes menu browsing, cart management, checkout,
+              and order-related activities in one application.
+            </p>
+          </section>
+
+          <section id="objectives" class="case__sec">
+            <h2>Objectives</h2>
+            <ul class="checks">
+              <li>
+                Develop a mobile application for convenient restaurant ordering.
+              </li>
+              <li>
+                Provide an organized menu for browsing available food items.
+              </li>
+              <li>
+                Allow users to manage selected items through a shopping cart.
+              </li>
+              <li>
+                Provide a structured checkout process with available ordering
+                and payment options.
+              </li>
+              <li>
+                Incorporate administrative functionality for managing
+                restaurant-related operations.
+              </li>
+              <li>Use SQLite to support application data storage.</li>
+            </ul>
+          </section>
+          <section id="stack" class="case__sec">
+            <h2>Technology Stack</h2>
+            <ul class="pf-stack" aria-label="Technology stack">
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#1389FD"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14.314 0 2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"
+                  /></svg
+                ><span>Flutter</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0A8F9C"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M4.105 4.105S9.158 1.58 11.684.316a3.1 3.1 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105z"
+                  /></svg
+                ><span>Dart</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  fill="#0F80CC"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a9 9 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13 13 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22 22 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.84 1.84 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a23 23 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27 27 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a10 10 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a33 33 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z"
+                  /></svg
+                ><span>SQLite</span>
+              </li>
+            </ul>
+          </section>
+          <section id="features" class="case__sec">
+            <h2>Implemented Features</h2>
+            <ul class="checks">
+              <li>Menu</li>
+              <li>Cart</li>
+              <li>Checkout</li>
+              <li>Pickup</li>
+              <li>Cash on delivery</li>
+              <li>Admin features</li>
+            </ul>
+          </section>
+          <section id="gallery" class="case__sec">
+            <h2>Screenshots</h2>
+
+            <div class="viewer" data-viewer>
+              <ul class="viewer__data" hidden>
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/login.png"
+                  data-group="Login"
+                  data-caption="Grabs & Bites login screen"
+                  data-w="1023"
+                  data-h="635"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/dashboard.jpg"
+                  data-group="Dashboard"
+                  data-caption="Main dashboard of the Grabs & Bites application"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/menu.jpg"
+                  data-group="Menu"
+                  data-caption="Food menu and available items"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/cart.jpg"
+                  data-group="Cart"
+                  data-caption="Shopping cart displaying selected food items"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/checkout.jpg"
+                  data-group="Checkout"
+                  data-caption="Checkout interface for placing an order"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/order-placed.jpg"
+                  data-group="Order Confirmation"
+                  data-caption="Order successfully placed confirmation"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/track-order.jpg"
+                  data-group="Order Tracking"
+                  data-caption="Order tracking interface"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/notification.jpg"
+                  data-group="Notifications"
+                  data-caption="Application notifications"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/grabs-and-bites/screenshots/profile.jpg"
+                  data-group="Profile"
+                  data-caption="User profile interface"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+              </ul>
+
+              <noscript>
+                <img
+                  src="../assets/images/projects/grabs-and-bites/login.png"
+                  alt="Grabs & Bites login screen"
+                  width="1023"
+                  height="635"
+                />
+              </noscript>
+            </div>
+          </section>
+          <section id="architecture" class="case__sec">
+            <h2>Architecture or Workflow</h2>
+            <p>
+              Grabs &amp; Bites follows a mobile application workflow built with
+              Flutter and Dart. SQLite is used for local data storage. The
+              application organizes the ordering process into several connected
+              stages.
+            </p>
+
+            <ol>
+              <li>
+                <strong>Menu Browsing:</strong>
+                Users explore the available food items.
+              </li>
+              <li>
+                <strong>Cart Management:</strong>
+                Users add and organize their selected items.
+              </li>
+              <li>
+                <strong>Checkout:</strong>
+                Users review their order and proceed with checkout.
+              </li>
+              <li>
+                <strong>Order Options:</strong>
+                Users select from the available options, including pickup and
+                cash on delivery.
+              </li>
+              <li>
+                <strong>Administration:</strong>
+                Administrative functionality supports the management side of the
+                application.
+              </li>
+            </ol>
+          </section>
+
+          <section id="challenges" class="case__sec">
+            <h2>Challenges and Solutions</h2>
+            <p>
+              One of the main development considerations was organizing the
+              different stages of the restaurant ordering process into a
+              consistent mobile experience. Menu browsing, cart management, and
+              checkout needed to work together as connected parts of the
+              application.
+            </p>
+            <p>
+              The application addresses this through a structured ordering
+              workflow and SQLite-based data storage. Flutter also provides a
+              unified framework for building the application's user interface
+              and interactive screens.
+            </p>
+          </section>
+
+          <section id="outcomes" class="case__sec">
+            <h2>Project Outcomes</h2>
+            <p>
+              The project resulted in a mobile restaurant ordering application
+              that brings essential ordering activities together in one
+              platform. It demonstrates the use of Flutter and Dart for mobile
+              application development, alongside SQLite for data storage.
+            </p>
+            <p>
+              Through this project, I gained practical experience in developing
+              mobile interfaces, organizing application workflows, handling
+              local data, and connecting customer- facing functionality with
+              administrative features.
+            </p>
+          </section>
+          <section id="links" class="case__sec">
+            <h2>Repository and Demo</h2>
+            <p>
+              The source code repository and live demo are not currently
+              available.
+            </p>
+          </section>
+          <nav class="pf-pager" aria-label="More projects">
+            <a href="smart-class-scheduling.html"
+              ><span>← Previous project</span
+              ><strong>Smart Class Scheduling System</strong></a
+            ><a href="book-borrowing-scheduler.html"
+              ><span>Next project →</span
+              ><strong
+                >Interactive Book Borrowing &amp; Return Scheduler</strong
+              ></a
+            >
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

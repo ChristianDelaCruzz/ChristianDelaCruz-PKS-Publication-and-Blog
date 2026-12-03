@@ -1,0 +1,42 @@
+@media (prefers-reduced-motion: no-preference) {
+  .js .site .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.6s,
+      transform 0.6s;
+  }
+  .js .site .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  .site .card,
+  .site .btn {
+    transition:
+      opacity 0.6s,
+      transform 0.25s,
+      box-shadow 0.25s;
+  }
+  .site .card.is-visible:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px -18px rgb(37 99 235/0.6);
+  }
+  .site .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -10px var(--blue);
+  }
+  .site .shot img {
+    transition: transform 0.5s;
+  }
+  .site .shot:hover img {
+    transform: scale(1.04);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .site {
+    transition: none;
+  }
+}

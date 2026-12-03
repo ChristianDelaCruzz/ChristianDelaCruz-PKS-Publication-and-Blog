@@ -1,0 +1,912 @@
+/* Portfolio gallery and project case studies */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+[data-cats][hidden],
+.pf-systems[hidden],
+.pf-box [hidden],
+[data-shot-all][hidden] {
+  display: none !important;
+}
+[id^="p-"] {
+  scroll-margin-top: 9rem;
+}
+.pf-in {
+  animation: pf-in 0.4s ease;
+}
+@keyframes pf-in {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+/* Screenshots and mockups */
+.site .pf-shot {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+.site .pf-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s var(--ease);
+}
+.pf-zoom {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgb(11 17 32/0.85);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.site .pf-shot:focus-visible {
+  outline: 3px solid #22d3ee;
+  outline-offset: -3px;
+}
+.pf-window {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 30px 60px -30px rgb(11 17 32/0.55);
+}
+.pf-window__bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.pf-window__bar i {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #94a3b8;
+  opacity: 0.6;
+}
+.pf-window__bar span {
+  margin-left: 0.5rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/* Phone: shows the centred form column of the real screenshot; Enlarge shows all of it */
+.pf-phone {
+  width: min(17.5rem, 100%);
+  margin-inline: auto;
+  padding: 0.6rem;
+  border-radius: 2.4rem;
+  background: #0b1120;
+  border: 2px solid #334766;
+  box-shadow: 0 40px 60px -30px rgb(11 17 32/0.6);
+}
+.site .pf-phone .pf-shot {
+  display: flex;
+  align-items: center;
+  aspect-ratio: 9/17;
+  border-radius: 1.9rem;
+  background: #f8f8f8;
+}
+.site .pf-phone img {
+  aspect-ratio: 520/635;
+  object-fit: cover;
+}
+.pf-phone .pf-zoom {
+  right: 50%;
+  translate: 50% 0;
+  white-space: nowrap;
+}
+
+/* Shared text parts */
+.pf-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.pf-kicker span {
+  color: var(--pf-accent, var(--link));
+}
+.site .pf-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 0;
+}
+.pf-stack li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.85rem 0.45rem 0.6rem;
+  border-radius: 10px;
+  border: 1px solid #d7deea;
+  background: #fff;
+  color: #0b1120;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.pf-stack svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+}
+.site .pf-list {
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 1rem;
+}
+.pf-list li::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.6rem;
+  vertical-align: 0.1em;
+  border-radius: 2px;
+  background: var(--pf-accent, var(--link));
+}
+.pf-pending {
+  margin: 0 0 1.25rem;
+  padding: 0.8rem 1rem;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Intro and index */
+.pf-intro {
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+  color: var(--hero-text);
+  background:
+    linear-gradient(var(--hero-grid) 1px, transparent 1px) 0 0/100% 3rem,
+    radial-gradient(40rem 20rem at 85% 0, var(--hero-glow), transparent 70%),
+    var(--hero-bg);
+}
+.pf-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 3rem;
+  align-items: center;
+}
+.site .pf-intro h1 {
+  margin: 0.25rem 0 1rem;
+  font-size: clamp(2.75rem, 6vw, 4.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+.pf-intro__text {
+  max-width: 34rem;
+  margin: 0 0 1.5rem;
+  color: var(--hero-soft);
+  font-size: 1.1rem;
+}
+.site .pf-toc {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--hero-line);
+}
+.site .pf-toc a {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--hero-line);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    padding 0.2s,
+    color 0.2s;
+}
+.pf-toc span {
+  font:
+    700 0.75rem ui-monospace,
+    Consolas,
+    monospace;
+  color: var(--hero-accent);
+}
+.site .pf-toc a:hover {
+  padding-left: 0.6rem;
+  color: var(--hero-accent);
+}
+.pf-filterbar {
+  position: sticky;
+  top: 4rem;
+  z-index: 20;
+  padding: 0.75rem 0;
+  background: var(--bg);
+  border-block: 1px solid var(--line);
+}
+.pf-filterbar .filters {
+  margin: 0;
+}
+
+/* 01 VyBora: dark product stage */
+.pf-vybora {
+  --pf-accent: #a78bfa;
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+  color: #f8fafc;
+  text-align: center;
+  background:
+    radial-gradient(
+      45rem 28rem at 15% 35%,
+      rgb(124 58 237/0.4),
+      transparent 70%
+    ),
+    radial-gradient(
+      45rem 28rem at 90% 55%,
+      rgb(37 99 235/0.35),
+      transparent 70%
+    ),
+    #0b1120;
+}
+.pf-vybora .pf-kicker {
+  justify-content: center;
+  color: #94a3b8;
+}
+.site .pf-vybora h2 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  color: #f8fafc;
+}
+.pf-vybora header > p:last-child {
+  max-width: 34rem;
+  margin: 0 auto 2.5rem;
+  color: #cbd5e1;
+}
+.pf-vybora .pf-window {
+  max-width: 60rem;
+  margin-inline: auto;
+  background: #111c30;
+  border-color: #3b3466;
+}
+.pf-vybora .pf-window__bar {
+  border-color: #3b3466;
+  color: #94a3b8;
+}
+.pf-vybora__info {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 2.5rem;
+  max-width: 60rem;
+  margin: 2.5rem auto 0;
+  text-align: left;
+  align-items: start;
+}
+.site .pf-vybora h3 {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+.pf-vybora__cta {
+  align-self: center;
+}
+.site .pf-vybora .btn {
+  background: linear-gradient(100deg, #7c3aed, #2563eb);
+  border-color: transparent;
+  color: #fff;
+}
+
+/* 02 Smart Class: timetable board */
+.pf-smart {
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0/8rem 100%,
+    linear-gradient(var(--line) 1px, transparent 1px) 0 0/100% 4rem,
+    var(--surface);
+}
+.pf-week {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin-bottom: 2rem;
+}
+.pf-week span {
+  padding: 0.45rem;
+  text-align: center;
+  font:
+    700 0.75rem ui-monospace,
+    Consolas,
+    monospace;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-top: 3px solid #22d3ee;
+  color: var(--muted);
+}
+.pf-week span:nth-child(odd) {
+  border-top-color: #2563eb;
+}
+.pf-smart__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+.pf-smart__grid > div:last-child {
+  padding: 2rem;
+  border-radius: 20px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.site .pf-smart h2,
+.site .pf-grabs h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  line-height: 1.2;
+}
+
+/* 03 Grabs & Bites: phone showcase */
+.pf-grabs {
+  --pf-accent: #ea580c;
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+}
+.pf-grabs__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+.pf-grabs__stage {
+  padding: 2.5rem 1rem;
+  border-radius: 32px;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgb(249 115 22/0.38),
+    rgb(249 115 22/0.08) 70%
+  );
+}
+
+/* 04-06 Other systems */
+.pf-systems {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+.site .pf-systems h2 {
+  margin-bottom: 2rem;
+}
+.pf-systems__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+.pf-sys {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg);
+  padding: 1.25rem;
+}
+.pf-sys--wide {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+.pf-sys--stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  height: 100%;
+}
+.pf-sys--rev .pf-window {
+  order: 2;
+  margin-top: auto;
+}
+.site .pf-sys h3 {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+/* Case study pages */
+.pf-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 3rem;
+  align-items: center;
+}
+.pf-hero__grid > * {
+  min-width: 0;
+}
+.case-vybora .pf-hero {
+  color: #f8fafc;
+  text-align: center;
+  background:
+    radial-gradient(
+      40rem 22rem at 20% 0,
+      rgb(124 58 237/0.45),
+      transparent 70%
+    ),
+    radial-gradient(
+      40rem 22rem at 90% 80%,
+      rgb(37 99 235/0.35),
+      transparent 70%
+    ),
+    #0b1120;
+}
+.case-vybora .pf-hero__grid {
+  grid-template-columns: minmax(0, 58rem);
+  justify-content: center;
+}
+.case-vybora .pf-hero h1,
+.case-vybora .pf-hero p {
+  color: #f8fafc;
+}
+.case-vybora .pf-hero .pf-stack,
+.case-vybora .pf-hero .actions {
+  justify-content: center;
+}
+.case-vybora .pf-hero .pf-window {
+  text-align: left;
+}
+.case-smart-class-scheduling .pf-hero {
+  background:
+    linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px) 0 0/4rem 100%,
+    linear-gradient(var(--hero-grid) 1px, transparent 1px) 0 0/100% 4rem,
+    var(--hero-bg);
+  border-top: 4px solid #22d3ee;
+}
+.case-grabs-and-bites .pf-hero {
+  background:
+    radial-gradient(
+      35rem 24rem at 75% 50%,
+      rgb(249 115 22/0.28),
+      transparent 70%
+    ),
+    var(--hero-bg);
+}
+.case-grabs-and-bites .pf-hero__grid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+.case-book-borrowing-scheduler .pf-hero {
+  background:
+    radial-gradient(
+      40rem 24rem at 90% 20%,
+      rgb(16 185 129/0.25),
+      transparent 70%
+    ),
+    var(--hero-bg);
+}
+.case-human-resource-management .pf-hero__media {
+  order: -1;
+}
+.case-library-management .pf-hero {
+  text-align: center;
+}
+.case-library-management .pf-hero__grid {
+  grid-template-columns: minmax(0, 52rem);
+  justify-content: center;
+}
+.case-library-management .pf-hero .actions {
+  justify-content: center;
+}
+.case-library-management .pf-hero .pf-window {
+  text-align: left;
+}
+.pf-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.site .pf-pager a {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--text);
+}
+.site .pf-pager a:last-child {
+  text-align: right;
+}
+.site .pf-pager a:hover {
+  border-color: var(--link);
+}
+.pf-pager span {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Lightbox */
+.pf-box {
+  width: min(96vw, 75rem);
+  max-width: 96vw;
+  max-height: 94vh;
+  padding: 1rem;
+  border: 1px solid #24324d;
+  border-radius: 18px;
+  background: #0b1120;
+  color: #f8fafc;
+}
+.pf-box::backdrop {
+  background: rgb(3 7 18/0.88);
+}
+.pf-box__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.pf-box__bar p {
+  margin: 0 auto 0 0;
+  color: #f8fafc;
+}
+.pf-box__stage {
+  position: relative;
+  touch-action: pan-y;
+}
+.site .pf-box__stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 68vh;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.site .pf-box button {
+  min-height: 2.75rem;
+  color: #f8fafc;
+  background: #111c30;
+  border: 1px solid #46598a;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.site .pf-box__close {
+  padding: 0 1rem;
+}
+.site .pf-box__nav {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  font-size: 1.6rem;
+}
+.pf-box__prev {
+  left: 0.5rem;
+}
+.pf-box__next {
+  right: 0.5rem;
+}
+.pf-box__thumbs {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  margin-top: 0.75rem;
+  padding: 2px;
+}
+.site .pf-box .pf-box__thumb {
+  flex: none;
+  width: 6rem;
+  height: 4rem;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.site .pf-box__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.site .pf-box .pf-box__thumb[aria-current="true"] {
+  border: 2px solid #22d3ee;
+}
+
+@media (hover: hover) {
+  .pf-window .pf-shot:hover img {
+    transform: scale(1.025);
+  }
+}
+@media (max-width: 900px) {
+  .pf-intro__grid,
+  .pf-smart__grid,
+  .pf-grabs__grid,
+  .pf-sys--wide,
+  .pf-vybora__info,
+  .pf-hero__grid,
+  .case-grabs-and-bites .pf-hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-systems__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-vybora__info {
+    gap: 1.5rem;
+  }
+  .pf-sys--rev .pf-window {
+    order: 0;
+    margin-top: 0;
+  }
+  .case-human-resource-management .pf-hero__media {
+    order: 0;
+  }
+  .pf-filterbar {
+    position: static;
+  }
+  [id^="p-"] {
+    scroll-margin-top: 5rem;
+  }
+}
+@media (max-width: 520px) {
+  .pf-pager,
+  .site .pf-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-week {
+    gap: 0.2rem;
+  }
+  .pf-week span {
+    font-size: 0.65rem;
+    padding: 0.35rem 0;
+  }
+  .pf-smart__grid > div:last-child {
+    padding: 1.25rem;
+  }
+  .pf-window .pf-zoom {
+    right: 0.35rem;
+    bottom: 0.35rem;
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-in,
+  .pf-shot img {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* ---- Alignment: one shared left and right edge ---- */
+/* Intro: heading block on top, project index in an even grid below */
+.pf-intro__grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.25rem;
+}
+.site .pf-toc {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  border-top: 0;
+}
+.site .pf-toc a {
+  height: 100%;
+  min-height: 3.5rem;
+  align-items: center;
+  border-bottom: 0;
+  border-top: 1px solid var(--hero-line);
+  line-height: 1.4;
+}
+.pf-toc span {
+  flex: none;
+  width: 1.25rem;
+}
+/* Filters: equal buttons spanning the full content width */
+.pf-filterbar .filters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.site .pf-filterbar .filters button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0.4rem 0.5rem;
+  text-align: center;
+  line-height: 1.3;
+}
+/* Other systems: both lower cards share the same order, button on one line */
+.pf-sys--rev .pf-window {
+  order: 0;
+  margin-top: 0;
+}
+.pf-sys__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.pf-sys--stack .pf-sys__body {
+  flex: 1;
+}
+.pf-sys--stack .pf-sys__body > .btn {
+  margin-top: auto;
+}
+
+/* Case studies: header, side menu and sections line up */
+.case-page .pf-hero__grid {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  justify-content: stretch;
+}
+.case-page .pf-hero,
+.case-page .pf-hero .pf-window {
+  text-align: left;
+}
+.case-page .pf-hero .pf-stack,
+.case-page .pf-hero .actions {
+  justify-content: flex-start;
+}
+.case-page .pf-hero p,
+.case-page .pf-hero h1 {
+  margin-left: 0;
+  margin-right: 0;
+}
+.case-human-resource-management .pf-hero__media {
+  order: 0;
+}
+.case-page .case {
+  align-items: start;
+}
+.case-page .case__nav {
+  border-left: 0;
+  top: 5.5rem;
+}
+.site.case-page .case__nav a {
+  display: block;
+  padding: 0.55rem 0;
+  line-height: 1.4;
+  border-top: 1px solid var(--line);
+}
+.site.case-page .case__sec > h2 {
+  margin: 0 0 1rem;
+  line-height: 1.3;
+}
+.case-page .case__sec > :last-child {
+  margin-bottom: 0;
+}
+.case-page .case__sec > p {
+  margin-top: 0;
+}
+.site.case-page .checks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 0;
+}
+.case-page .checks li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+.case-page .checks li::before {
+  margin: 0;
+}
+.case-page .facts {
+  margin: 1rem 0 0;
+}
+.case-page .facts div {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+}
+.case-page .pf-stack {
+  margin-block: 0;
+}
+.case-page .pf-hero .pf-stack {
+  margin-block: 1.25rem;
+}
+.case-page .case__sec > .pf-stack + .empty {
+  margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .pf-toc,
+  .site .pf-toc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pf-filterbar .filters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .case-page .pf-hero__grid,
+  .case-page .case {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .site.case-page .case__nav a {
+    padding: 0.45rem 0.9rem;
+    border: 1px solid var(--line);
+    white-space: nowrap;
+  }
+  .site.case-page .checks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .site .pf-toc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-filterbar .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .site.case-page .checks,
+  .case-page .facts div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .case-page .facts div {
+    gap: 0.25rem;
+  }
+}
+
+/* Case headers: balanced titles, readable on the dark VyBora header */
+.case-page .pf-hero__grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.site.case-page .pf-hero h1 {
+  font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.site.case-vybora .pf-hero .label {
+  color: #22d3ee;
+}
+.site.case-vybora .pf-hero .btn--secondary {
+  background: transparent;
+  color: #f8fafc;
+  border-color: #46598a;
+}
+.case-vybora .pf-hero .pf-window {
+  background: #111c30;
+  border-color: #3b3466;
+}
+.case-vybora .pf-hero .pf-window__bar {
+  border-color: #3b3466;
+  color: #94a3b8;
+}
+@media (max-width: 900px) {
+  .case-page .pf-hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---- Mobile menu fix: hide the sticky filter bar while the menu is open ---- */
+/* main.js adds .menu-open to <html> when the menu opens. visibility keeps the
+   layout the same, so nothing jumps when the menu closes. */
+html.menu-open .pf-filterbar {
+  visibility: hidden;
+  z-index: 0;
+  pointer-events: none;
+}

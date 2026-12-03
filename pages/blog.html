@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Technical Knowledge Hub — My Portfolio</title>
+    <meta
+      name="description"
+      content="A technical knowledge hub covering programming, databases, system development, and Information Technology, by Christian F. Dela Cruz."
+    />
+    <meta
+      property="og:title"
+      content="Technical Knowledge Hub — Christian F. Dela Cruz"
+    />
+    <meta
+      property="og:description"
+      content="Explore. Understand. Develop. Programming concepts, database technologies, and system development notes."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/blog.css" />
+  </head>
+  <body class="site">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html" aria-current="page">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="mg-hero" aria-labelledby="hub-title">
+        <div class="wrap">
+          <div class="mg-hero__grid">
+            <div class="mg-hero__text">
+              <p class="mg-hero__label">Technical knowledge hub</p>
+              <h1 id="hub-title">Technical <em>Knowledge Hub</em></h1>
+              <p class="mg-hero__tagline">Explore. Understand. Develop.</p>
+              <p class="mg-hero__intro">
+                A collection of technical concepts, programming knowledge,
+                database technologies, system development practices, and
+                academic experiences that reflect my continuous learning journey
+                in Information Technology.
+              </p>
+              <p class="mg-hero__actions">
+                <a class="btn" href="#topics"
+                  >Explore categories
+                  <span class="arrow" aria-hidden="true">→</span></a
+                ><a class="btn btn--outline" href="#examples">Code examples</a>
+              </p>
+            </div>
+            <nav class="mg-cover" aria-labelledby="cover-h">
+              <p class="mg-cover__top" aria-hidden="true">
+                <span>&lt;/&gt;</span><span>Index</span>
+              </p>
+              <h2 id="cover-h">Six knowledge categories</h2>
+              <ol>
+                <li>
+                  <a href="#t-programming" data-jump="programming"
+                    ><span aria-hidden="true">01</span>Programming &amp;
+                    Development</a
+                  >
+                </li>
+                <li>
+                  <a href="#t-database" data-jump="database"
+                    ><span aria-hidden="true">02</span>Database Management</a
+                  >
+                </li>
+                <li>
+                  <a href="#t-systems" data-jump="systems"
+                    ><span aria-hidden="true">03</span>System Development</a
+                  >
+                </li>
+                <li>
+                  <a href="#t-it" data-jump="it"
+                    ><span aria-hidden="true">04</span>Information Technology</a
+                  >
+                </li>
+                <li>
+                  <a href="#t-academic" data-jump="academic"
+                    ><span aria-hidden="true">05</span>Academic Experiences</a
+                  >
+                </li>
+                <li>
+                  <a href="#t-insights" data-jump="insights"
+                    ><span aria-hidden="true">06</span>Personal Insights</a
+                  >
+                </li>
+              </ol>
+            </nav>
+          </div>
+          <dl class="mg-strip">
+            <div>
+              <dt>Written by</dt>
+              <dd>Christian F. Dela Cruz</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Software and Information Technology</dd>
+            </div>
+            <div>
+              <dt>Coverage</dt>
+              <dd>6 knowledge categories</dd>
+            </div>
+            <div>
+              <dt>Program</dt>
+              <dd>BS Information Technology</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="mg-explore" id="explore" aria-labelledby="explore-h">
+        <div class="wrap">
+          <h2 id="explore-h" class="mg-head">Explore Technical Knowledge</h2>
+          <div class="mg-explore__grid">
+            <p class="mg-explore__lead">
+              The hub organizes technical topics into six knowledge categories,
+              so each area of Information Technology has its own place. Each
+              category lists the topics I study and the concepts I am working to
+              understand more deeply.
+            </p>
+            <ul class="mg-explore__points">
+              <li>
+                <strong>Learning notes</strong>
+                <span
+                  >Concepts explained in my own words, as I study them.</span
+                >
+              </li>
+              <li>
+                <strong>Practical code</strong>
+                <span>
+                  Short examples that show a concept in action, with a copy
+                  button for each one.
+                </span>
+              </li>
+              <li>
+                <strong>Continuous review</strong>
+                <span
+                  >Topics revisited and refined as my understanding grows.</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="mg-topics">
+        <div class="wrap" role="group" aria-label="Filter knowledge categories">
+          <button
+            type="button"
+            data-pick="all"
+            data-name="All categories"
+            aria-pressed="true"
+          >
+            <span class="mg-tab__num" aria-hidden="true">All</span>
+            <span class="mg-tab__name">All Categories</span>
+            <span class="mg-tab__count" data-count="all"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="programming"
+            data-name="Programming &amp; Development"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">01</span>
+            <span class="mg-tab__name">Programming &amp; Development</span>
+            <span class="mg-tab__count" data-count="programming"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="database"
+            data-name="Database Management"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">02</span>
+            <span class="mg-tab__name">Database Management</span>
+            <span class="mg-tab__count" data-count="database"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="systems"
+            data-name="System Development"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">03</span>
+            <span class="mg-tab__name">System Development</span>
+            <span class="mg-tab__count" data-count="systems"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="it"
+            data-name="Information Technology"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">04</span>
+            <span class="mg-tab__name">Information Technology</span>
+            <span class="mg-tab__count" data-count="it"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="academic"
+            data-name="Academic Experiences"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">05</span>
+            <span class="mg-tab__name">Academic Experiences</span>
+            <span class="mg-tab__count" data-count="academic"></span>
+          </button>
+          <button
+            type="button"
+            data-pick="insights"
+            data-name="Personal Insights"
+            aria-pressed="false"
+          >
+            <span class="mg-tab__num" aria-hidden="true">06</span>
+            <span class="mg-tab__name">Personal Insights</span>
+            <span class="mg-tab__count" data-count="insights"></span>
+          </button>
+        </div>
+      </div>
+
+      <section class="mg-library" id="topics" aria-labelledby="topics-h">
+        <div class="wrap">
+          <h2 id="topics-h" class="mg-head">Knowledge categories</h2>
+          <p class="mg-sr" id="mg-status" aria-live="polite"></p>
+          <div class="mg-depts">
+            <section
+              class="mg-dept"
+              data-topic="programming"
+              aria-labelledby="t-programming"
+            >
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">01</span>
+                  <h3 id="t-programming">Programming &amp; Development</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                Core programming concepts, from variables and control flow to
+                object-oriented design and problem-solving.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>Variables and data types</strong>
+                  <span
+                    >Storing values and knowing what kind of value each one
+                    holds.</span
+                  >
+                </li>
+                <li>
+                  <strong>Conditional statements and loops</strong>
+                  <span
+                    >Choosing a path with if statements and repeating work with
+                    loops.</span
+                  >
+                </li>
+                <li>
+                  <strong>Functions and methods</strong>
+                  <span
+                    >Reusable blocks of code that take inputs and return
+                    results.</span
+                  >
+                </li>
+                <li>
+                  <strong>Object-oriented programming</strong>
+                  <span
+                    >Classes and objects, with attributes, methods, and
+                    inheritance.</span
+                  >
+                </li>
+                <li>
+                  <strong>Data structures and algorithms</strong>
+                  <span
+                    >Lists, dictionaries, and step-by-step methods that process
+                    them.</span
+                  >
+                </li>
+                <li>
+                  <strong>Debugging and problem-solving</strong>
+                  <span
+                    >Reading error messages, tracing the cause, and testing one
+                    change at a time.</span
+                  >
+                </li>
+              </ul>
+              <a
+                class="mg-dept__link"
+                href="#t-programming"
+                data-jump="programming"
+                >Show only this category →</a
+              >
+            </section>
+
+            <section
+              class="mg-dept"
+              data-topic="database"
+              aria-labelledby="t-database"
+            >
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <ellipse cx="12" cy="6" rx="8" ry="3" />
+                    <path
+                      d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">02</span>
+                  <h3 id="t-database">Database Management</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                How data is stored, related, and queried, from relational
+                concepts to the platforms I study.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>Database fundamentals</strong>
+                  <span
+                    >What a database stores, and how tables, rows, and columns
+                    organize it.</span
+                  >
+                </li>
+                <li>
+                  <strong>Relational databases</strong>
+                  <span
+                    >Related tables linked by keys, and queried with SQL.</span
+                  >
+                </li>
+                <li>
+                  <strong>SQL queries and CRUD operations</strong>
+                  <span
+                    >Create, read, update, and delete records with SELECT,
+                    INSERT, UPDATE, and DELETE.</span
+                  >
+                </li>
+                <li>
+                  <strong>Primary and foreign keys</strong>
+                  <span
+                    >A unique identifier for each row, and a link to a row in
+                    another table.</span
+                  >
+                </li>
+                <li>
+                  <strong>Relationships and normalization</strong>
+                  <span
+                    >One-to-many links, and splitting data to avoid repeated
+                    values.</span
+                  >
+                </li>
+                <li>
+                  <strong>Database platforms</strong>
+                  <span
+                    >SQLite, MySQL, PostgreSQL, Firebase, and Supabase.</span
+                  >
+                </li>
+              </ul>
+              <a class="mg-dept__link" href="#t-database" data-jump="database"
+                >Show only this category →</a
+              >
+            </section>
+
+            <section
+              class="mg-dept"
+              data-topic="systems"
+              aria-labelledby="t-systems"
+            >
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="8.5" y="14" width="7" height="7" rx="1.5" />
+                    <path d="M6.5 10v2.5h11V10M12 12.5V14" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">03</span>
+                  <h3 id="t-systems">System Development</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                How a software system moves from requirements to design,
+                implementation, testing, and maintenance.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>Software development life cycle</strong>
+                  <span
+                    >The stages from planning through implementation to
+                    maintenance.</span
+                  >
+                </li>
+                <li>
+                  <strong>Requirements gathering</strong>
+                  <span>Identifying what users need the system to do.</span>
+                </li>
+                <li>
+                  <strong>System analysis and design</strong>
+                  <span
+                    >Modeling processes and data with diagrams before
+                    coding.</span
+                  >
+                </li>
+                <li>
+                  <strong>Frontend and backend development</strong>
+                  <span
+                    >The interface users see, and the server logic and data
+                    behind it.</span
+                  >
+                </li>
+                <li>
+                  <strong>System architecture</strong>
+                  <span
+                    >How the components of an application connect and work
+                    together.</span
+                  >
+                </li>
+                <li>
+                  <strong>Software testing and maintenance</strong>
+                  <span
+                    >Checking that features work, then keeping them working
+                    after release.</span
+                  >
+                </li>
+              </ul>
+              <a class="mg-dept__link" href="#t-systems" data-jump="systems"
+                >Show only this category →</a
+              >
+            </section>
+
+            <section class="mg-dept" data-topic="it" aria-labelledby="t-it">
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path
+                      d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">04</span>
+                  <h3 id="t-it">Information Technology</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                The broader foundation of computing: systems, networks,
+                security, cloud platforms, and where the field is heading.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>IT fundamentals</strong>
+                  <span
+                    >The core ideas behind hardware, software, and how they work
+                    together.</span
+                  >
+                </li>
+                <li>
+                  <strong>Computer systems and operating systems</strong>
+                  <span
+                    >How an operating system manages processes, files, and
+                    memory.</span
+                  >
+                </li>
+                <li>
+                  <strong>Computer networking</strong>
+                  <span
+                    >IP addresses, protocols, and how data travels between
+                    devices.</span
+                  >
+                </li>
+                <li>
+                  <strong>Cybersecurity fundamentals</strong>
+                  <span
+                    >Authentication, encryption, and safe handling of
+                    data.</span
+                  >
+                </li>
+                <li>
+                  <strong>Cloud computing</strong>
+                  <span
+                    >Running and deploying software on remote
+                    infrastructure.</span
+                  >
+                </li>
+                <li>
+                  <strong>Emerging technologies</strong>
+                  <span
+                    >Current trends such as artificial intelligence and machine
+                    learning.</span
+                  >
+                </li>
+              </ul>
+              <a class="mg-dept__link" href="#t-it" data-jump="it"
+                >Show only this category →</a
+              >
+            </section>
+
+            <section
+              class="mg-dept"
+              data-topic="academic"
+              aria-labelledby="t-academic"
+            >
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M2 9l10-5 10 5-10 5L2 9z" />
+                    <path
+                      d="M6 11.5V16c0 1.2 2.7 3 6 3s6-1.8 6-3v-4.5M22 9v6"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">05</span>
+                  <h3 id="t-academic">Academic Experiences</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                What I learn in college, and the academic work that puts it into
+                practice, from exercises to system documentation.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>Programming coursework</strong>
+                  <span
+                    >Concepts practiced through classes and laboratory
+                    exercises.</span
+                  >
+                </li>
+                <li>
+                  <strong>Academic IT projects</strong>
+                  <span
+                    >Systems built for coursework, from planning through
+                    testing.</span
+                  >
+                </li>
+                <li>
+                  <strong>System documentation</strong>
+                  <span
+                    >Requirements, design, and testing records for each
+                    system.</span
+                  >
+                </li>
+                <li>
+                  <strong>Database design</strong>
+                  <span
+                    >Tables, keys, and relationships planned for academic
+                    systems.</span
+                  >
+                </li>
+                <li>
+                  <strong>System diagrams</strong>
+                  <span>ERD, DFD, use case, and activity diagrams.</span>
+                </li>
+                <li>
+                  <strong>Lessons from academic work</strong>
+                  <span
+                    >What each requirement taught me about planning and
+                    deadlines.</span
+                  >
+                </li>
+              </ul>
+              <a class="mg-dept__link" href="#t-academic" data-jump="academic"
+                >Show only this category →</a
+              >
+            </section>
+
+            <section
+              class="mg-dept"
+              data-topic="insights"
+              aria-labelledby="t-insights"
+            >
+              <header class="mg-dept__head">
+                <span class="mg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="mg-dept__num" aria-hidden="true">06</span>
+                  <h3 id="t-insights">Personal Insights</h3>
+                </div>
+              </header>
+              <p class="mg-dept__desc">
+                Reflections on learning programming, solving problems, and
+                improving over time.
+              </p>
+              <ul class="mg-items">
+                <li>
+                  <strong>Learning programming</strong>
+                  <span
+                    >How I approach learning a new language and new
+                    concepts.</span
+                  >
+                </li>
+                <li>
+                  <strong>Technical challenges and debugging</strong>
+                  <span
+                    >Working through errors methodically when something
+                    breaks.</span
+                  >
+                </li>
+                <li>
+                  <strong>Problem-solving approaches</strong>
+                  <span
+                    >Breaking large problems into smaller parts that can be
+                    tested one at a time.</span
+                  >
+                </li>
+                <li>
+                  <strong>Development reflections</strong>
+                  <span
+                    >What I notice when code fails or a design has to
+                    change.</span
+                  >
+                </li>
+                <li>
+                  <strong>Lessons learned</strong>
+                  <span
+                    >What each project and exercise has taught me so far.</span
+                  >
+                </li>
+                <li>
+                  <strong>Goals and continuous improvement</strong>
+                  <span
+                    >The skills I want to strengthen next, and how I track
+                    progress.</span
+                  >
+                </li>
+              </ul>
+              <a class="mg-dept__link" href="#t-insights" data-jump="insights"
+                >Show only this category →</a
+              >
+            </section>
+          </div>
+        </div>
+      </section>
+      <section class="mg-examples" id="examples" aria-labelledby="examples-h">
+        <div class="wrap">
+          <h2 id="examples-h" class="mg-head">Practical Code Examples</h2>
+
+          <p class="mg-examples__intro">
+            Explore practical programming and database examples that demonstrate
+            how technical concepts work. Each example includes an explanation,
+            sample code, expected output, and important learning points to help
+            connect theoretical knowledge with actual implementation.
+          </p>
+
+          <div class="mg-examples__grid">
+            <!-- PROGRAMMING: CONDITIONALS AND LOOPS -->
+            <article class="mg-example" data-example-for="programming">
+              <p class="mg-example__tag">Programming &amp; Development</p>
+              <h3>01. Conditional Statements and Loops</h3>
+
+              <p>
+                Conditional statements allow a program to make decisions based
+                on whether a condition is true or false. Loops, on the other
+                hand, allow instructions to execute repeatedly without writing
+                the same code multiple times.
+              </p>
+
+              <p>
+                <strong>Learning objective:</strong> Understand how to control
+                program execution using conditions and repetition.
+              </p>
+
+              <pre><code class="language-python">def grade_message(score):
+    if score >= 90:
+        return "Excellent"
+    elif score >= 75:
+        return "Good"
+    else:
+        return "Keep practicing"
+
+scores = [95, 82, 68]
+
+for score in scores:
+    print(grade_message(score))</code></pre>
+
+              <p><strong>Expected output:</strong></p>
+              <pre><code class="language-text">Excellent
+Good
+Keep practicing</code></pre>
+
+              <ul class="mg-example__notes">
+                <li>
+                  <code>if</code> evaluates the first condition. If it is false,
+                  Python checks the following <code>elif</code> condition.
+                </li>
+                <li>
+                  <code>else</code> executes when none of the previous
+                  conditions are satisfied.
+                </li>
+                <li>
+                  The <code>for</code> loop processes each value stored in the
+                  <code>scores</code> list.
+                </li>
+                <li>
+                  The function <code>grade_message()</code> evaluates each score
+                  and returns the corresponding message.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Practical application:</strong> Conditional statements
+                and loops are commonly used in grading systems, attendance
+                applications, validation processes, and automated calculations.
+              </p>
+
+              <p>
+                <strong>Key takeaway:</strong> Conditions determine which
+                instructions execute, while loops make repetitive operations
+                more efficient.
+              </p>
+            </article>
+
+            <!-- PROGRAMMING: OBJECT-ORIENTED PROGRAMMING -->
+            <article class="mg-example" data-example-for="programming">
+              <p class="mg-example__tag">Programming &amp; Development</p>
+              <h3>02. Object-Oriented Programming</h3>
+
+              <p>
+                Object-Oriented Programming (OOP) is a programming approach that
+                organizes code around classes and objects. A class defines the
+                structure and behavior of an object, while an object is an
+                individual instance created from that class.
+              </p>
+
+              <p>
+                <strong>Learning objective:</strong> Understand how classes,
+                objects, attributes, constructors, and methods work together.
+              </p>
+
+              <pre><code class="language-python">class Student:
+    def __init__(self, name, program):
+        self.name = name
+        self.program = program
+
+    def introduce(self):
+        return f"{self.name} is studying {self.program}."
+
+student = Student("Maria", "BS Information Technology")
+
+print(student.introduce())</code></pre>
+
+              <p><strong>Expected output:</strong></p>
+              <pre><code class="language-text">Maria is studying BS Information Technology.</code></pre>
+
+              <ul class="mg-example__notes">
+                <li>
+                  <code>class Student</code> defines a blueprint for creating
+                  student objects.
+                </li>
+                <li>
+                  <code>__init__()</code> is a constructor that initializes an
+                  object's attributes when it is created.
+                </li>
+                <li><code>self</code> refers to the current object.</li>
+                <li>
+                  <code>name</code> and <code>program</code> are attributes that
+                  store information about the student.
+                </li>
+                <li>
+                  <code>introduce()</code> is a method that defines behavior
+                  available to the object.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Practical application:</strong> OOP is useful for
+                organizing larger applications, such as student information
+                systems, inventory management systems, and employee management
+                applications.
+              </p>
+
+              <p>
+                <strong>Key takeaway:</strong> Classes organize data and
+                behavior into reusable structures, helping developers create
+                applications that are easier to maintain and extend.
+              </p>
+            </article>
+
+            <!-- DATABASE: CRUD OPERATIONS -->
+            <article class="mg-example" data-example-for="database">
+              <p class="mg-example__tag">Database Management</p>
+              <h3>03. SQL CRUD Operations</h3>
+
+              <p>
+                CRUD represents the four fundamental operations performed when
+                managing data in a database: Create, Read, Update, and Delete.
+                SQL provides commands for inserting, retrieving, modifying, and
+                removing records.
+              </p>
+
+              <p>
+                <strong>Learning objective:</strong> Understand how SQL
+                statements manage records in a relational database using SQLite.
+              </p>
+
+              <pre><code class="language-sql">-- Create a courses table
+CREATE TABLE courses (
+    course_id INTEGER PRIMARY KEY,
+    course_name TEXT NOT NULL,
+    units INTEGER
+);
+
+-- Create a record
+INSERT INTO courses (course_name, units)
+VALUES ('Database Management', 3);
+
+-- Read records
+SELECT course_id, course_name, units
+FROM courses
+WHERE units >= 3;
+
+-- Update a record
+UPDATE courses
+SET units = 4
+WHERE course_id = 1;
+
+-- Delete a record
+DELETE FROM courses
+WHERE course_id = 1;</code></pre>
+
+              <p><strong>Understanding the operations:</strong></p>
+
+              <ul class="mg-example__notes">
+                <li>
+                  <code>CREATE TABLE</code> establishes a new database table
+                  with defined columns.
+                </li>
+                <li><code>INSERT</code> adds a new record to the table.</li>
+                <li>
+                  <code>SELECT</code> retrieves records that match the specified
+                  conditions.
+                </li>
+                <li><code>UPDATE</code> modifies existing records.</li>
+                <li><code>DELETE</code> removes records from the table.</li>
+                <li>
+                  <code>WHERE</code> identifies which records should be
+                  affected. Without it, UPDATE and DELETE can affect every
+                  record.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Practical application:</strong> CRUD operations are
+                fundamental to student registration, inventory systems, account
+                management, and other database-driven applications.
+              </p>
+
+              <p>
+                <strong>Key takeaway:</strong> CRUD operations provide the
+                foundation for managing information in almost every
+                database-driven application.
+              </p>
+            </article>
+
+            <!-- DATABASE: PRIMARY AND FOREIGN KEYS -->
+            <article class="mg-example" data-example-for="database">
+              <p class="mg-example__tag">Database Management</p>
+              <h3>04. Primary Keys and Foreign Keys</h3>
+
+              <p>
+                Database tables often need to be connected to represent
+                relationships between different types of information. Primary
+                keys uniquely identify records, while foreign keys establish
+                references between related tables.
+              </p>
+
+              <p>
+                <strong>Learning objective:</strong> Understand how relational
+                databases connect records and maintain referential integrity.
+              </p>
+
+              <pre><code class="language-sql">PRAGMA foreign_keys = ON;
+
+CREATE TABLE students (
+    student_id INTEGER PRIMARY KEY,
+    full_name TEXT NOT NULL
+);
+
+CREATE TABLE enrollments (
+    enrollment_id INTEGER PRIMARY KEY,
+    student_id INTEGER NOT NULL,
+    course_code TEXT NOT NULL,
+    FOREIGN KEY (student_id)
+        REFERENCES students (student_id)
+);</code></pre>
+
+              <ul class="mg-example__notes">
+                <li>
+                  <code>student_id</code> is the primary key in the
+                  <code>students</code> table.
+                </li>
+                <li>
+                  The same <code>student_id</code> becomes a foreign key in the
+                  <code>enrollments</code> table.
+                </li>
+                <li>
+                  This establishes a one-to-many relationship: one student can
+                  have multiple enrollment records.
+                </li>
+                <li>
+                  <code>NOT NULL</code> prevents an enrollment record from
+                  having an empty student reference.
+                </li>
+                <li>
+                  SQLite requires foreign-key enforcement to be enabled for each
+                  database connection using
+                  <code>PRAGMA foreign_keys = ON;</code>.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Practical application:</strong> This relationship is
+                useful in student information systems, course registration,
+                order management, and other applications that connect records
+                across multiple tables.
+              </p>
+
+              <p>
+                <strong>Key takeaway:</strong> Primary and foreign keys help
+                establish reliable relationships between database tables.
+              </p>
+            </article>
+
+            <!-- SYSTEM DEVELOPMENT: FRONTEND AND BACKEND -->
+            <article class="mg-example" data-example-for="systems">
+              <p class="mg-example__tag">System Development</p>
+              <h3>05. Frontend and Backend Communication</h3>
+
+              <p>
+                A web application commonly separates its user interface
+                (frontend) from its server-side operations (backend). The
+                frontend sends requests to the backend, which processes them and
+                returns information, often in JSON format.
+              </p>
+
+              <p>
+                <strong>Learning objective:</strong> Understand how a frontend
+                application requests and receives information from a backend
+                API.
+              </p>
+
+              <pre><code class="language-javascript">async function loadTasks() {
+  try {
+    const response = await fetch("/api/tasks");
+
+    if (!response.ok) {
+      throw new Error(
+        `Request failed: ${response.status}`
+      );
+    }
+
+    const tasks = await response.json();
+
+    console.log(tasks);
+    return tasks;
+  } catch (error) {
+    console.error("Unable to load tasks:", error);
+  }
+}
+
+loadTasks();</code></pre>
+
+              <p><strong>Example response from the backend:</strong></p>
+
+              <pre><code class="language-json">[
+  {
+    "id": 1,
+    "title": "Complete documentation",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Review database design",
+    "completed": true
+  }
+]</code></pre>
+
+              <ul class="mg-example__notes">
+                <li>
+                  <code>fetch()</code> sends an HTTP request to the specified
+                  API endpoint.
+                </li>
+                <li>
+                  <code>async</code> and <code>await</code> allow asynchronous
+                  operations to be handled in a readable way.
+                </li>
+                <li>
+                  <code>response.ok</code> checks whether the HTTP response
+                  indicates success.
+                </li>
+                <li>
+                  <code>response.json()</code> converts the JSON response into a
+                  JavaScript value.
+                </li>
+                <li>
+                  <code>try...catch</code> handles errors that may occur during
+                  the request or processing.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Practical application:</strong> This approach is used in
+                dashboards, task management systems, student portals, online
+                stores, and other web applications.
+              </p>
+
+              <p>
+                <strong>Key takeaway:</strong> Frontend and backend components
+                communicate through defined interfaces, allowing applications to
+                retrieve and process data.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/blog-data.js" defer></script>
+    <script src="../js/blog.js" defer></script>
+  </body>
+</html>

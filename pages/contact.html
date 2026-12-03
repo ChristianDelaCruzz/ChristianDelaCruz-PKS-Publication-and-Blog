@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Me — My Portfolio</title>
+    <meta name="description" content="Contact Christian F. Dela Cruz." />
+    <meta property="og:title" content="Contact Me — Christian F. Dela Cruz" />
+    <meta property="og:description" content="Contact Christian F. Dela Cruz." />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body class="site">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html" aria-current="page">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="ct">
+      <section class="ct-hero">
+        <svg
+          class="ct-mesh"
+          viewBox="0 0 1200 460"
+          preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <defs>
+            <linearGradient id="ct-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22d3ee" />
+              <stop offset="1" stop-color="#2563eb" />
+            </linearGradient>
+          </defs>
+          <line x1="70" y1="95" x2="330" y2="120" />
+          <line x1="70" y1="95" x2="120" y2="200" />
+          <line x1="120" y1="200" x2="215" y2="300" />
+          <line x1="215" y1="300" x2="160" y2="420" />
+          <line x1="330" y1="120" x2="470" y2="60" />
+          <line x1="1130" y1="85" x2="880" y2="110" />
+          <line x1="880" y1="110" x2="985" y2="290" />
+          <line x1="985" y1="290" x2="1060" y2="410" />
+          <line x1="1130" y1="85" x2="1180" y2="250" />
+          <line x1="1180" y1="250" x2="985" y2="290" />
+          <line x1="985" y1="290" x2="760" y2="400" />
+          <line x1="1060" y1="410" x2="760" y2="400" />
+          <line x1="215" y1="300" x2="330" y2="120" />
+          <circle class="n" cx="70" cy="95" r="4" />
+          <circle class="n" cx="215" cy="300" r="4" />
+          <circle class="n" cx="330" cy="120" r="4" />
+          <circle class="n" cx="160" cy="420" r="4" />
+          <circle class="n" cx="470" cy="60" r="4" />
+          <circle class="n" cx="1130" cy="85" r="4" />
+          <circle class="n" cx="985" cy="290" r="4" />
+          <circle class="n" cx="880" cy="110" r="4" />
+          <circle class="n" cx="1060" cy="410" r="4" />
+          <circle class="n" cx="760" cy="400" r="4" />
+          <circle class="n" cx="120" cy="200" r="4" />
+          <circle class="n" cx="1180" cy="250" r="4" />
+          <circle class="p" cx="70" cy="95" r="6" />
+          <circle class="p" cx="470" cy="60" r="6" />
+          <circle class="p" cx="985" cy="290" r="6" />
+          <circle class="p" cx="760" cy="400" r="6" />
+        </svg>
+        <div class="wrap ct-hero__inner reveal">
+          <p class="label">Get in touch</p>
+          <h1>Let’s build something meaningful.</h1>
+          <p class="ct-hero__lead">
+            I’m always open to connecting with fellow developers, discussing
+            technology, exploring project opportunities, and sharing ideas. Feel
+            free to reach out.
+          </p>
+          <p class="ct-avail">
+            <svg
+              class="ct-i"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"
+              /></svg
+            ><span
+              >Open to meaningful conversations and project
+              collaborations.</span
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="ct-body" aria-label="Contact options and message form">
+        <div class="wrap ct-grid">
+          <div class="ct-channels">
+            <h2 class="ct-h reveal">Contact information</h2>
+            <p class="ct-sub reveal">Choose whichever channel suits you.</p>
+            <ul class="ct-list">
+              <li class="ct-card is-empty reveal" data-key="email">
+                <span class="ct-ico"
+                  ><svg
+                    class="ct-brand"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="M3.5 7.5l8.5 6 8.5-6" /></svg
+                ></span>
+                <div class="ct-card__text">
+                  <h3 class="ct-card__title">
+                    <a class="ct-card__link" aria-disabled="true">Email</a>
+                  </h3>
+                  <p class="ct-card__desc">
+                    Best for questions, collaborations, and longer messages.
+                  </p>
+                  <p class="ct-card__value">Not yet added</p>
+                </div>
+                <button
+                  type="button"
+                  class="ct-copy"
+                  aria-label="Copy email address"
+                  hidden
+                >
+                  <svg
+                    class="ct-i"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <rect x="9" y="9" width="11" height="11" rx="2" />
+                    <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+                  </svg>
+                </button>
+              </li>
+              <li class="ct-card is-empty reveal" data-key="linkedin">
+                <span class="ct-ico"
+                  ><svg
+                    class="ct-brand"
+                    aria-hidden="true"
+                    focusable="false"
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"
+                    /></svg
+                ></span>
+                <div class="ct-card__text">
+                  <h3 class="ct-card__title">
+                    <a class="ct-card__link" aria-disabled="true">LinkedIn</a>
+                  </h3>
+                  <p class="ct-card__desc">
+                    Connect professionally and follow my journey in IT.
+                  </p>
+                  <p class="ct-card__value">Not yet added</p>
+                </div>
+                <span class="ct-ext" aria-hidden="true"
+                  ><svg
+                    class="ct-i"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M7 17L17 7M9 7h8v8" /></svg
+                ></span>
+              </li>
+              <li class="ct-card is-empty reveal" data-key="github">
+                <span class="ct-ico"
+                  ><svg
+                    class="ct-brand"
+                    aria-hidden="true"
+                    focusable="false"
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"
+                    /></svg
+                ></span>
+                <div class="ct-card__text">
+                  <h3 class="ct-card__title">
+                    <a class="ct-card__link" aria-disabled="true">GitHub</a>
+                  </h3>
+                  <p class="ct-card__desc">
+                    See my code and project repositories.
+                  </p>
+                  <p class="ct-card__value">Not yet added</p>
+                </div>
+                <span class="ct-ext" aria-hidden="true"
+                  ><svg
+                    class="ct-i"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M7 17L17 7M9 7h8v8" /></svg
+                ></span>
+              </li>
+              <li class="ct-card is-empty reveal" data-key="facebook">
+                <span class="ct-ico"
+                  ><svg
+                    class="ct-brand"
+                    aria-hidden="true"
+                    focusable="false"
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 320 512"
+                  >
+                    <path
+                      d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"
+                    /></svg
+                ></span>
+                <div class="ct-card__text">
+                  <h3 class="ct-card__title">
+                    <a class="ct-card__link" aria-disabled="true">Facebook</a>
+                  </h3>
+                  <p class="ct-card__desc">
+                    Send a message or connect on Facebook.
+                  </p>
+                  <p class="ct-card__value">Not yet added</p>
+                </div>
+                <span class="ct-ext" aria-hidden="true"
+                  ><svg
+                    class="ct-i"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M7 17L17 7M9 7h8v8" /></svg
+                ></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ct-formbox reveal">
+            <h2 class="ct-h">Send a message</h2>
+            <p class="ct-sub">
+              Fill in the form and I’ll read it as soon as I can.
+            </p>
+            <p class="ct-notice" id="ct-notice">
+              Message delivery is not connected yet, so this form cannot send
+              until a form service is added.
+            </p>
+            <form class="ct-form" id="ct-form" novalidate>
+              <div class="ct-row">
+                <div class="ct-field">
+                  <label for="ct-name">Full name</label
+                  ><input
+                    id="ct-name"
+                    name="name"
+                    type="text"
+                    placeholder="Your name"
+                    maxlength="80"
+                    autocomplete="name"
+                    required
+                    aria-describedby="ct-name-e"
+                  /><small class="ct-err" id="ct-name-e"></small>
+                </div>
+                <div class="ct-field">
+                  <label for="ct-email">Email address</label
+                  ><input
+                    id="ct-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    maxlength="120"
+                    autocomplete="email"
+                    required
+                    aria-describedby="ct-email-e"
+                    inputmode="email"
+                  /><small class="ct-err" id="ct-email-e"></small>
+                </div>
+              </div>
+              <div class="ct-field">
+                <label for="ct-subject">Subject</label
+                ><input
+                  id="ct-subject"
+                  name="subject"
+                  type="text"
+                  placeholder="What is this about?"
+                  maxlength="120"
+                  autocomplete="off"
+                  required
+                  aria-describedby="ct-subject-e"
+                /><small class="ct-err" id="ct-subject-e"></small>
+              </div>
+              <div class="ct-field">
+                <label for="ct-message">Message</label>
+                <textarea
+                  id="ct-message"
+                  name="message"
+                  rows="6"
+                  placeholder="Write your message here"
+                  maxlength="1000"
+                  required
+                  aria-describedby="ct-message-e ct-count"
+                ></textarea>
+                <div class="ct-meta">
+                  <small class="ct-err" id="ct-message-e"></small
+                  ><small class="ct-count" id="ct-count">0 / 1000</small>
+                </div>
+              </div>
+              <input
+                class="ct-hp"
+                type="text"
+                name="_gotcha"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <p class="ct-privacy">
+                <svg
+                  class="ct-i"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="5" y="11" width="14" height="9" rx="2" />
+                  <path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg
+                ><span
+                  >Your name, email address, and message are sent through a form
+                  service to my inbox and are used only to read and reply to
+                  your message.</span
+                >
+              </p>
+              <div class="ct-actions">
+                <button class="btn btn--gradient ct-send" type="submit">
+                  <span class="ct-spin" aria-hidden="true"></span
+                  ><span class="ct-send__label">Send message</span
+                  ><svg
+                    class="ct-i"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="ct-status"
+                id="ct-status"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="ct-cta reveal" aria-labelledby="cta-h">
+        <div class="wrap">
+          <div class="ct-cta__panel">
+            <div>
+              <h2 id="cta-h">Not ready to write yet?</h2>
+              <p>Take a look at the projects I’ve built first.</p>
+            </div>
+            <a class="btn" href="../pages/portfolio.html"
+              >View my projects
+              <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/contact.js" defer></script>
+  </body>
+</html>

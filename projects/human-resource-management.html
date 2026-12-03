@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Human Resource Management System — My Portfolio</title>
+    <meta
+      name="description"
+      content="Human Resource Management System, a project by Christian F. Dela Cruz."
+    />
+    <meta
+      property="og:title"
+      content="Human Resource Management System — Christian F. Dela Cruz"
+    />
+    <meta
+      property="og:description"
+      content="Human Resource Management System, a project by Christian F. Dela Cruz."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body class="site case-page case-human-resource-management">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html" aria-current="page">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head pf-hero">
+        <div class="wrap pf-hero__grid">
+          <div>
+            <p class="label">Management system</p>
+            <h1>Human Resource Management System</h1>
+            <p>
+              A web-based Human Resource Management System designed to
+              streamline employee management, recruitment, payroll, and
+              organizational operations through a centralized platform.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#gallery">View screenshots</a
+              ><a class="btn btn--secondary" href="../pages/portfolio.html"
+                >All projects</a
+              >
+            </div>
+          </div>
+          <div class="pf-hero__media">
+            <div class="pf-window">
+              <div class="pf-window__bar" aria-hidden="true">
+                <i></i><i></i><i></i
+                ><span>Human Resource Management System</span>
+              </div>
+              <a
+                class="pf-shot"
+                href="../assets/images/projects/human-resource-management/login.png"
+                data-shot="human-resource-management"
+                data-caption="HR portal sign-in screen"
+                aria-label="Enlarge screenshot: HR portal sign-in screen"
+                ><img
+                  src="../assets/images/projects/human-resource-management/login.png"
+                  alt="HR portal sign-in screen"
+                  width="1023"
+                  height="604"
+                /><span class="pf-zoom" aria-hidden="true">Enlarge ⤢</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap case">
+        <nav class="case__nav" aria-label="Case study sections">
+          <a href="#overview">Project Overview</a
+          ><a href="#introduction">Introduction</a
+          ><a href="#problem">Problem Statement</a
+          ><a href="#objectives">Objectives</a
+          ><a href="#stack">Technology Stack</a
+          ><a href="#features">Implemented Features</a
+          ><a href="#gallery">Screenshots</a
+          ><a href="#architecture">Architecture or Workflow</a
+          ><a href="#challenges">Challenges and Solutions</a
+          ><a href="#outcomes">Project Outcomes</a
+          ><a href="#links">Repository and Demo</a>
+        </nav>
+        <div>
+          <section id="overview" class="case__sec">
+            <h2>Project Overview</h2>
+            <p>
+              The Human Resource Management System (HRMS) is a web-based
+              application developed to centralize and simplify human resource
+              operations within an organization. It provides tools for managing
+              employee information, organizational departments, job positions,
+              recruitment applications, payroll records, and company activities.
+            </p>
+            <p>
+              The system supports three primary user roles: Superadmin, Admin,
+              and Employee. It also provides a recruitment process where
+              applicants can submit their resumes for available job positions.
+              Once an application is approved, the system automatically creates
+              an employee record.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Category</dt>
+                <dd>Human Resource Management System</dd>
+              </div>
+              <div>
+                <dt>Application Type</dt>
+                <dd>Web-Based Application</dd>
+              </div>
+              <div>
+                <dt>Frontend</dt>
+                <dd>React, JavaScript, Tailwind CSS</dd>
+              </div>
+              <div>
+                <dt>Backend and Database</dt>
+                <dd>Supabase</dd>
+              </div>
+              <div>
+                <dt>User Roles</dt>
+                <dd>Superadmin, Admin, Employee</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section id="introduction" class="case__sec">
+            <h2>Introduction</h2>
+            <p>
+              Human resource management plays an important role in maintaining
+              an organization's workforce and administrative operations.
+              Managing employee records, recruitment, departments, positions,
+              and payroll requires an organized approach to ensure that
+              information remains accessible and properly maintained.
+            </p>
+            <p>
+              The Human Resource Management System was developed to provide a
+              centralized digital platform for these activities. Instead of
+              handling different human resource operations separately,
+              authorized users can access employee information, manage
+              organizational structures, process recruitment applications, and
+              oversee payroll records through one application.
+            </p>
+            <p>
+              The system also provides employees with access to their personal
+              employment information, payroll details, notifications, and
+              company announcements.
+            </p>
+          </section>
+
+          <section id="problem" class="case__sec">
+            <h2>Problem Statement</h2>
+            <p>
+              Managing human resource operations can become difficult when
+              employee records, recruitment applications, organizational
+              information, and payroll data are handled through separate
+              processes. Without a centralized platform, monitoring employee
+              information and maintaining organizational records may require
+              additional administrative effort.
+            </p>
+            <p>
+              Recruitment also requires an organized process for receiving
+              applications, reviewing submitted resumes, and tracking applicant
+              decisions. Similarly, employee information and payroll records
+              need to remain accessible to authorized personnel while protecting
+              confidential information.
+            </p>
+            <p>
+              The system addresses these concerns by providing a centralized
+              platform for employee management, recruitment, payroll,
+              organizational administration, and employee information access.
+            </p>
+          </section>
+
+          <section id="objectives" class="case__sec">
+            <h2>Objectives</h2>
+            <p>
+              The main objective of the Human Resource Management System is to
+              simplify and centralize essential human resource operations
+              through a web-based application.
+            </p>
+            <ul>
+              <li>
+                Centralize employee records and organizational information.
+              </li>
+              <li>
+                Provide employee management tools for adding, viewing, editing,
+                deactivating, and reactivating employee records.
+              </li>
+              <li>
+                Organize departments, positions, roles, and employee directory
+                information.
+              </li>
+              <li>
+                Provide a recruitment process for submitting and reviewing job
+                applications and resumes.
+              </li>
+              <li>
+                Automate employee record creation after an application receives
+                approval.
+              </li>
+              <li>
+                Support payroll management and employee access to payroll
+                information.
+              </li>
+              <li>
+                Provide role-based access for Superadmin, Admin, and Employee
+                accounts.
+              </li>
+              <li>
+                Present company analytics, notifications, and downloadable
+                reports.
+              </li>
+            </ul>
+          </section>
+
+          <section id="stack" class="case__sec">
+            <h2>Technology Stack</h2>
+            <p>
+              The application was developed using modern web technologies to
+              build its user interface, application logic, styling, backend
+              services, and database operations.
+            </p>
+            <ul>
+              <li>
+                <strong>React:</strong> Used to build the application's
+                component-based user interface.
+              </li>
+              <li>
+                <strong>JavaScript:</strong> Handles application logic,
+                interactions, and dynamic functionality.
+              </li>
+              <li>
+                <strong>Tailwind CSS:</strong> Provides utility-based styling
+                and responsive interface design.
+              </li>
+              <li>
+                <strong>Supabase:</strong> Provides backend services, database
+                functionality, and authentication support.
+              </li>
+            </ul>
+          </section>
+
+          <section id="features" class="case__sec">
+            <h2>Implemented Features</h2>
+
+            <h3>Dashboard and Analytics</h3>
+            <ul>
+              <li>Company Hiring &amp; Growth overview.</li>
+              <li>Staff Distribution information.</li>
+              <li>Company-wide Activity monitoring.</li>
+              <li>Employee and department statistics.</li>
+              <li>Recruitment and payroll summaries.</li>
+            </ul>
+
+            <h3>Employee Management</h3>
+            <ul>
+              <li>Add and manage employee records.</li>
+              <li>View individual employee profiles.</li>
+              <li>Edit employee information.</li>
+              <li>Deactivate and reactivate employee records.</li>
+              <li>Track active and deactivated employee statuses.</li>
+              <li>Restrict login access for deactivated employees.</li>
+            </ul>
+
+            <h3>Organizational Management</h3>
+            <ul>
+              <li>Manage company departments.</li>
+              <li>Add departments with descriptions.</li>
+              <li>Manage employee roles and positions.</li>
+              <li>Access the company employee directory.</li>
+            </ul>
+
+            <h3>Recruitment Management</h3>
+            <ul>
+              <li>Provide job application functionality for applicants.</li>
+              <li>Accept resume submissions.</li>
+              <li>Review submitted job applications.</li>
+              <li>Track Pending, Approved, and Rejected applications.</li>
+              <li>Automatically create employee records after approval.</li>
+            </ul>
+
+            <h3>Payroll Management</h3>
+            <ul>
+              <li>Create and manage employee payroll records.</li>
+              <li>Set employee basic salaries.</li>
+              <li>Calculate deductions and allowances.</li>
+              <li>Calculate net salary.</li>
+              <li>View payroll history.</li>
+              <li>Generate and print payslips.</li>
+            </ul>
+
+            <h3>Employee Portal</h3>
+            <ul>
+              <li>View personal profiles and employment information.</li>
+              <li>Update personal information.</li>
+              <li>View payroll records and payslips.</li>
+              <li>Receive system notifications.</li>
+              <li>View company announcements.</li>
+            </ul>
+
+            <h3>Authentication and Access Control</h3>
+            <ul>
+              <li>Login and account authentication.</li>
+              <li>Superadmin, Admin, and Employee roles.</li>
+              <li>Role-based dashboards and access restrictions.</li>
+              <li>Password reset and account recovery.</li>
+              <li>Protected pages and restricted administrative access.</li>
+            </ul>
+
+            <h3>Notifications, Reports, and Activity Logs</h3>
+            <ul>
+              <li>System notifications.</li>
+              <li>Employee and recruitment analytics.</li>
+              <li>Payroll and organizational reports.</li>
+              <li>Display and download reports.</li>
+              <li>Activity logging for important administrative actions.</li>
+            </ul>
+          </section>
+
+          <section id="gallery" class="case__sec">
+            <h2>Screenshots</h2>
+            <div class="viewer" data-viewer>
+              <ul class="viewer__data" hidden>
+                <li
+                  data-src="../assets/images/projects/human-resource-management/login.png"
+                  data-group="Login"
+                  data-caption="Human Resource Management System login screen"
+                  data-w="1023"
+                  data-h="604"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/human-resource-management/screenshots/dashboard.png"
+                  data-group="Dashboard"
+                  data-caption="HRMS dashboard showing company hiring, growth, staff distribution, and company-wide activity"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/human-resource-management/screenshots/employee-management.png"
+                  data-group="Employee Management"
+                  data-caption="Employee management interface for viewing and managing employee records"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/human-resource-management/screenshots/departments.png"
+                  data-group="Departments"
+                  data-caption="Department management interface displaying company departments"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/human-resource-management/screenshots/directory.png"
+                  data-group="Employee Directory"
+                  data-caption="Company employee directory"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/human-resource-management/screenshots/recruitment.png"
+                  data-group="Recruitment"
+                  data-caption="Recruitment interface for managing job applications"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+              </ul>
+
+              <noscript>
+                <img
+                  src="../assets/images/projects/human-resource-management/login.png"
+                  alt="Human Resource Management System login screen"
+                  width="1023"
+                  height="604"
+                />
+              </noscript>
+            </div>
+          </section>
+
+          <section id="architecture" class="case__sec">
+            <h2>Architecture or Workflow</h2>
+            <p>
+              The Human Resource Management System follows a web-based
+              application structure using React for the frontend and Supabase
+              for backend services and database operations. JavaScript handles
+              application interactions, while Tailwind CSS is used for the user
+              interface.
+            </p>
+
+            <h3>System Workflow</h3>
+            <ol>
+              <li>
+                <strong>User Authentication:</strong>
+                Users access the system through the login interface. Their
+                assigned roles determine which features and dashboards they can
+                access.
+              </li>
+              <li>
+                <strong>Administrative Operations:</strong>
+                Superadmins and Admins manage employee records, departments,
+                positions, roles, and organizational information.
+              </li>
+              <li>
+                <strong>Recruitment Process:</strong>
+                Applicants select available job opportunities and submit their
+                resumes for review.
+              </li>
+              <li>
+                <strong>Application Review:</strong>
+                Authorized personnel review applications and assign Pending,
+                Approved, or Rejected statuses.
+              </li>
+              <li>
+                <strong>Employee Creation:</strong>
+                When an application is approved, the system automatically
+                creates an employee record.
+              </li>
+              <li>
+                <strong>Payroll Management:</strong>
+                Authorized personnel manage employee salary records, deductions,
+                allowances, and payslips.
+              </li>
+              <li>
+                <strong>Employee Access:</strong>
+                Employees access their personal information, employment details,
+                payroll records, notifications, and announcements.
+              </li>
+              <li>
+                <strong>Monitoring and Reporting:</strong>
+                The system presents company analytics and activity information,
+                with reports available for download.
+              </li>
+            </ol>
+          </section>
+
+          <section id="challenges" class="case__sec">
+            <h2>Challenges and Solutions</h2>
+
+            <h3>Managing Multiple User Roles</h3>
+            <p>
+              The system supports Superadmin, Admin, and Employee accounts, each
+              with different access requirements. This requires careful handling
+              of permissions and protected application pages.
+            </p>
+            <p>
+              <strong>Solution:</strong> Role-based access control was
+              implemented to organize user permissions and restrict access to
+              authorized features.
+            </p>
+
+            <h3>Organizing Recruitment and Employee Records</h3>
+            <p>
+              Recruitment applications and employee information need to be
+              connected to support the transition from applicant approval to
+              employee onboarding.
+            </p>
+            <p>
+              <strong>Solution:</strong> The recruitment workflow includes
+              application status tracking and automatic employee record creation
+              after approval.
+            </p>
+
+            <h3>Maintaining Employee Account Status</h3>
+            <p>
+              Employee account access must reflect the employee's current status
+              within the organization.
+            </p>
+            <p>
+              <strong>Solution:</strong> Employee status management supports
+              deactivation and reactivation, with deactivated employees
+              prevented from logging in.
+            </p>
+
+            <h3>Centralizing Human Resource Information</h3>
+            <p>
+              Employee information, organizational structures, recruitment, and
+              payroll records involve different types of data that must remain
+              organized.
+            </p>
+            <p>
+              <strong>Solution:</strong> Supabase provides the backend services
+              and database functionality used by the application to manage its
+              information.
+            </p>
+          </section>
+
+          <section id="outcomes" class="case__sec">
+            <h2>Project Outcomes</h2>
+            <p>
+              The Human Resource Management System provides a centralized
+              platform for managing essential organizational and human resource
+              operations. It brings together employee management, recruitment,
+              payroll, department administration, and employee information
+              access within one web-based application.
+            </p>
+            <p>
+              The recruitment workflow supports application tracking and
+              automatic employee record creation after approval, helping connect
+              the hiring process with employee management.
+            </p>
+            <p>
+              Role-based access, employee status controls, notifications,
+              activity logs, and downloadable reports also support organized
+              administration and information management.
+            </p>
+            <p>
+              Through this project, I gained practical experience in developing
+              a React-based application, working with JavaScript and Tailwind
+              CSS, and integrating Supabase for backend services and database
+              operations.
+            </p>
+          </section>
+          <section id="links" class="case__sec">
+            <h2>Repository and Demo</h2>
+            <p>
+              The source code repository and live demonstration link are not
+              currently available.
+            </p>
+          </section>
+          <nav class="pf-pager" aria-label="More projects">
+            <a href="book-borrowing-scheduler.html"
+              ><span>← Previous project</span
+              ><strong
+                >Interactive Book Borrowing &amp; Return Scheduler</strong
+              ></a
+            ><a href="library-management.html"
+              ><span>Next project →</span
+              ><strong>Library Management System</strong></a
+            >
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

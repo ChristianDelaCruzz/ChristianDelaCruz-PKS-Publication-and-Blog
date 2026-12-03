@@ -1,0 +1,402 @@
+/* About Me layout. Needs style.css and premium.css.
+   Alignment system: the facts row and every split section share one 4-column
+   grid, so headings, text and rules line up down the whole page. */
+
+/* ---------- Hero ---------- */
+.ab-intro {
+  overflow: hidden;
+  padding: clamp(3rem, 8vw, 6.5rem) 0 0;
+  color: var(--hero-text);
+  border-bottom: 1px solid var(--hero-line);
+  background:
+    radial-gradient(40rem 22rem at 100% 0, var(--hero-glow), transparent 70%),
+    radial-gradient(35rem 20rem at 0 100%, var(--hero-glow2), transparent 70%),
+    var(--hero-bg);
+}
+.ab-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: end;
+}
+.site .ab-intro .label {
+  margin: 0 0 1.25rem;
+  color: var(--hero-accent);
+}
+.site .ab-intro h1 {
+  margin: 0;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+.ab-intro em {
+  display: block;
+  width: fit-content;
+  font-style: normal;
+  color: transparent;
+  background: linear-gradient(100deg, #2563eb, #0891b2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  padding-bottom: 0.22em;
+  margin-bottom: -0.12em;
+}
+:root[data-theme="dark"] .ab-intro em {
+  background-image: linear-gradient(100deg, #60a5fa, #22d3ee);
+}
+.ab-intro__text {
+  max-width: 40ch;
+  margin: 1.75rem 0 2rem;
+  padding-left: 1.5rem;
+  border-left: 3px solid var(--hero-accent);
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: var(--hero-soft);
+}
+.ab-intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.site .ab-intro .ab-ghost {
+  background: transparent;
+  color: var(--hero-text);
+  border: 1px solid var(--hero-line);
+  box-shadow: none;
+}
+.site .ab-intro .ab-ghost:hover {
+  border-color: var(--hero-accent);
+}
+
+/* Portrait with ambient light and floating labels */
+.ab-portrait {
+  position: relative;
+  isolation: isolate;
+  justify-self: end;
+  width: min(100%, 23rem);
+  margin: 0;
+}
+.ab-portrait::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: -1;
+  filter: blur(20px);
+  background:
+    radial-gradient(60% 60% at 30% 25%, rgb(37 99 235/0.5), transparent 70%),
+    radial-gradient(50% 50% at 75% 80%, rgb(34 211 238/0.35), transparent 70%);
+}
+.ab-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 24px;
+  border: 1px solid var(--hero-line);
+}
+.ab-chip {
+  position: absolute;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--hero-text);
+  background: color-mix(in srgb, var(--hero-bg) 75%, transparent);
+  border: 1px solid var(--hero-line);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: ab-float 6s ease-in-out infinite alternate;
+}
+.ab-chip--a {
+  top: 10%;
+  left: -8%;
+}
+.ab-chip--b {
+  right: -6%;
+  bottom: 14%;
+  animation-delay: -3s;
+}
+@keyframes ab-float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+/* Facts row: 4 equal columns, the same grid the split sections use */
+.ab-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  margin-block: clamp(2.5rem, 5vw, 4rem) 0;
+  padding: 0;
+  border-top: 1px solid var(--hero-line);
+}
+.ab-facts div {
+  padding: 1.25rem 1.25rem 1.5rem 0;
+}
+.ab-facts div + div {
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--hero-line);
+}
+.ab-facts dt {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--hero-muted);
+}
+.ab-facts dd {
+  margin: 0.3rem 0 0;
+  font-weight: 600;
+}
+
+/* ---------- Sections ---------- */
+.ab-sec {
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+}
+.ab-sec--tint {
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+
+/* Heading in column 1; content starts at column 2, on the same line as the
+   second fact column. Both begin 1.75rem below their rule. */
+.ab-split {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+}
+.ab-split > header {
+  grid-column: 1;
+  position: sticky;
+  top: 6rem;
+  padding: 1.75rem 1.25rem 0 0;
+}
+.ab-split > :last-child {
+  grid-column: 2 / -1;
+  padding-left: 1.25rem;
+}
+.ab-num {
+  display: block;
+  margin-bottom: 0.5rem;
+  font:
+    700 0.85rem ui-monospace,
+    Consolas,
+    monospace;
+  color: var(--link);
+}
+.site .ab-sec h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  letter-spacing: -0.025em;
+}
+
+.ab-edu,
+.ab-focus,
+.ab-index {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Education */
+.ab-edu li {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--line);
+}
+.ab-edu li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.ab-year {
+  justify-self: start;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--link);
+  white-space: nowrap;
+}
+.site .ab-edu h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+.ab-edu p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Journey */
+.ab-lead {
+  margin: 0 0 2rem;
+  padding-top: 1.75rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  line-height: 1.55;
+  font-weight: 500;
+}
+.ab-focus {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.ab-focus li {
+  position: relative;
+  padding: 2.25rem 1.5rem 1.5rem;
+  background: var(--bg);
+  font-weight: 700;
+}
+.ab-focus li::before {
+  content: "";
+  position: absolute;
+  top: 1.25rem;
+  left: 1.5rem;
+  width: 2rem;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #2563eb, #22d3ee);
+  transition: width 0.25s var(--ease);
+}
+
+/* Interests: no horizontal inset, so text lines up with the other sections */
+.ab-index li {
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--line);
+  font-size: clamp(1.15rem, 2.6vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.ab-index li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- Career goals / call to action ---------- */
+.ab-goal__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(14rem, auto);
+  gap: 2.5rem;
+  align-items: center;
+  padding: clamp(1.75rem, 5vw, 3.5rem);
+  border-radius: 24px;
+  color: #f8fafc;
+  border: 1px solid #24324d;
+  background:
+    radial-gradient(
+      30rem 18rem at 100% 0,
+      rgb(37 99 235/0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      24rem 14rem at 0 100%,
+      rgb(34 211 238/0.25),
+      transparent 70%
+    ),
+    #111c30;
+}
+.site .ab-goal .ab-num {
+  color: #22d3ee;
+}
+.site .ab-goal h2 {
+  margin-bottom: 0.75rem;
+}
+.ab-goal__panel p {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #cbd5e1;
+}
+.ab-goal__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.ab-goal__actions .btn {
+  justify-content: center;
+  text-align: center;
+}
+.site .ab-goal .ab-ghost {
+  background: transparent;
+  border-color: #46598a;
+  box-shadow: none;
+}
+.site .ab-goal .ab-ghost:hover {
+  border-color: #22d3ee;
+}
+
+@media (hover: hover) {
+  .ab-focus li:hover::before {
+    width: 4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ab-chip {
+    animation: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .ab-intro__grid,
+  .ab-goal__panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ab-portrait {
+    justify-self: start;
+    width: min(100%, 20rem);
+  }
+  .ab-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ab-split > header {
+    grid-column: auto;
+    position: static;
+    padding: 0 0 1.25rem;
+  }
+  .ab-split > :last-child {
+    grid-column: auto;
+    padding-left: 0;
+  }
+  .ab-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ab-facts div:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .ab-facts div:nth-child(n + 3) {
+    border-top: 1px solid var(--hero-line);
+  }
+}
+@media (max-width: 520px) {
+  .ab-chip--a {
+    left: 0;
+  }
+  .ab-chip--b {
+    right: 0;
+  }
+  .ab-facts,
+  .ab-focus {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ab-facts div,
+  .ab-facts div + div {
+    padding: 0.9rem 0;
+    border-left: 0;
+  }
+  .ab-facts div + div {
+    border-top: 1px solid var(--hero-line);
+  }
+  .ab-edu li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+}

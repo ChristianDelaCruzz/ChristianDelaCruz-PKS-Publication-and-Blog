@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Article title — My Portfolio</title>
+    <meta name="robots" content="noindex" />
+    <!-- Delete this line in your copy -->
+    <meta name="description" content="" />
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/blog.css" />
+  </head>
+  <body class="site">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html" aria-current="page">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <div
+        class="art-progress"
+        role="progressbar"
+        aria-label="Reading progress"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+      >
+        <span></span>
+      </div>
+      <header class="art-head">
+        <div class="wrap">
+          <p>
+            <a class="art-back" href="../pages/blog.html"
+              >← Back to Technical Blog</a
+            >
+          </p>
+          <p class="art-flag">
+            Template: this is not a published article. Delete this line in your
+            copy.
+          </p>
+          <p class="mg-meta"><span class="mg-cat">Category</span></p>
+          <h1>Article title</h1>
+          <p class="art-sub">
+            A one or two sentence introduction to the article.
+          </p>
+          <dl class="art-facts">
+            <div>
+              <dt>Author</dt>
+              <dd>Christian F. Dela Cruz</dd>
+            </div>
+            <div>
+              <dt>Published</dt>
+              <dd>Date to be added</dd>
+            </div>
+            <div>
+              <dt>Updated</dt>
+              <dd>Remove if not updated</dd>
+            </div>
+            <div>
+              <dt>Reading time</dt>
+              <dd data-minutes>Calculated</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <div class="wrap art-layout">
+        <details class="art-toc" open>
+          <summary>In this article</summary>
+          <nav aria-label="Table of contents"><ol></ol></nav>
+        </details>
+        <article class="art-sheet">
+          <div class="art-body">
+            <h2>First section heading</h2>
+            <p>
+              Replace this with your own writing. The contents list, reading
+              time and progress bar are built from what you write here.
+            </p>
+            <ul>
+              <li>List item</li>
+              <li>Another list item</li>
+            </ul>
+            <blockquote>
+              <p>Use a quotation or callout for a key idea.</p>
+            </blockquote>
+
+            <h2>Code example</h2>
+            <p>
+              Set the language in the class name, for example
+              <code>language-python</code>, <code>language-sql</code> or
+              <code>language-typescript</code>.
+            </p>
+            <pre><code class="language-python"># Layout sample only: replace with code from your article
+def greet(name):
+    return "Hello, " + name</code></pre>
+
+            <h3>A table</h3>
+            <div class="art-table">
+              <table>
+                <caption>
+                  Table 1. Caption
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Column</th>
+                    <th scope="col">Column</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Value</td>
+                    <td>Value</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2>Diagrams and screenshots</h2>
+            <figure>
+              <div class="art-figure">
+                Replace this box with &lt;img src="…" alt="…"&gt;
+              </div>
+              <figcaption>Figure 1. Describe the image.</figcaption>
+            </figure>
+          </div>
+
+          <section class="art-related" aria-labelledby="related-h">
+            <h2 id="related-h">Related articles</h2>
+            <div class="art-related__slot">
+              <p class="mg-none">No related articles yet.</p>
+            </div>
+          </section>
+          <nav class="art-pager" aria-label="Previous and next article"></nav>
+          <p>
+            <a class="btn btn--outline" href="../pages/blog.html"
+              >← Back to Technical Blog</a
+            >
+          </p>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/blog-data.js" defer></script>
+    <script src="../js/blog.js" defer></script>
+  </body>
+</html>

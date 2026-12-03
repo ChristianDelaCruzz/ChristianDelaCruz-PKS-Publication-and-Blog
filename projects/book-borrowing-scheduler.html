@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Interactive Book Borrowing &amp; Return Scheduler — My Portfolio
+    </title>
+    <meta
+      name="description"
+      content="Interactive Book Borrowing &amp; Return Scheduler, a project by Christian F. Dela Cruz."
+    />
+    <meta
+      property="og:title"
+      content="Interactive Book Borrowing &amp; Return Scheduler — Christian F. Dela Cruz"
+    />
+    <meta
+      property="og:description"
+      content="Interactive Book Borrowing &amp; Return Scheduler, a project by Christian F. Dela Cruz."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/premium.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body class="site case-page case-book-borrowing-scheduler">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="brand" href="../index.html"
+          ><span class="brand__mark" aria-hidden="true">CD</span
+          ><span>My Portfolio</span></a
+        >
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="../index.html">Home</a
+          ><a href="../pages/about.html">About Me</a
+          ><a href="../pages/skills.html">Skills</a
+          ><a href="../pages/portfolio.html" aria-current="page">Portfolio</a
+          ><a href="../publications/pks/index.html">PKS Publication</a
+          ><a href="../pages/blog.html">Technical Blog</a
+          ><a href="../pages/education.html">Education</a
+          ><a href="../pages/experience.html">Experience</a
+          ><a href="../pages/contact.html">Contact</a>
+        </nav>
+        <div class="site-tools">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn-icon"
+            aria-label="Dark mode"
+            title="Toggle theme"
+            aria-pressed="false"
+          >
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"
+              /></svg
+            ><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" />
+            </svg></button
+          ><button
+            type="button"
+            id="menu-toggle"
+            class="btn-icon"
+            aria-label="Menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head pf-hero">
+        <div class="wrap pf-hero__grid">
+          <div>
+            <p class="label">Academic · Management</p>
+            <h1>Interactive Book Borrowing &amp; Return Scheduler</h1>
+            <p>
+              A web-based library management application that allows students
+              and staff to browse books, submit borrowing requests, reserve
+              unavailable books, and schedule book pickups and returns. It also
+              provides librarians and administrators with tools for managing
+              library operations, transactions, and records.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#gallery">View screenshots</a
+              ><a class="btn btn--secondary" href="../pages/portfolio.html"
+                >All projects</a
+              >
+            </div>
+          </div>
+          <div class="pf-hero__media">
+            <div class="pf-window">
+              <div class="pf-window__bar" aria-hidden="true">
+                <i></i><i></i><i></i
+                ><span>Interactive Book Borrowing &amp; Return Scheduler</span>
+              </div>
+              <a
+                class="pf-shot"
+                href="../assets/images/projects/book-borrowing-scheduler/login.png"
+                data-shot="book-borrowing-scheduler"
+                data-caption="Book borrowing system login screen"
+                aria-label="Enlarge screenshot: Book borrowing system login screen"
+                ><img
+                  src="../assets/images/projects/book-borrowing-scheduler/login.png"
+                  alt="Book borrowing system login screen"
+                  width="1023"
+                  height="641"
+                /><span class="pf-zoom" aria-hidden="true">Enlarge ⤢</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap case">
+        <nav class="case__nav" aria-label="Case study sections">
+          <a href="#overview">Project Overview</a
+          ><a href="#introduction">Introduction</a
+          ><a href="#problem">Problem Statement</a
+          ><a href="#objectives">Objectives</a
+          ><a href="#stack">Technology Stack</a
+          ><a href="#features">Implemented Features</a
+          ><a href="#gallery">Screenshots</a
+          ><a href="#architecture">Architecture or Workflow</a
+          ><a href="#challenges">Challenges and Solutions</a
+          ><a href="#outcomes">Project Outcomes</a
+          ><a href="#links">Repository and Demo</a>
+        </nav>
+        <div>
+          <section id="overview" class="case__sec">
+            <h2>Project Overview</h2>
+            <p>
+              The Interactive Book Borrowing &amp; Return Scheduler is a
+              web-based library management system designed to organize library
+              resources and simplify the book borrowing and returning process.
+              It provides students and staff with convenient access to the
+              library catalog, book reservations, borrowing requests, and
+              scheduled transactions.
+            </p>
+            <p>
+              The system also provides librarians and administrators with
+              dedicated management tools for book records, borrowing approvals,
+              reservations, overdue transactions, fines, user accounts, reports,
+              and library activities.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Category</dt>
+                <dd>Academic · Library Management</dd>
+              </div>
+              <div>
+                <dt>Application Type</dt>
+                <dd>Web Application</dd>
+              </div>
+              <div>
+                <dt>Frontend</dt>
+                <dd>HTML, CSS, JavaScript</dd>
+              </div>
+              <div>
+                <dt>Backend</dt>
+                <dd>PHP</dd>
+              </div>
+              <div>
+                <dt>Database</dt>
+                <dd>MySQL</dd>
+              </div>
+              <div>
+                <dt>Development Environment</dt>
+                <dd>XAMPP</dd>
+              </div>
+              <div>
+                <dt>User Roles</dt>
+                <dd>Students, Staff, Librarians, Administrators</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="introduction" class="case__sec">
+            <h2>Introduction</h2>
+            <p>
+              The Interactive Book Borrowing &amp; Return Scheduler is a
+              library-based application designed to make book borrowing and
+              returning more organized and convenient. It provides students,
+              staff, librarians, and administrators with access to a centralized
+              library system.
+            </p>
+            <p>
+              Students and staff can explore the library's book collection,
+              browse different genres, view book details, submit borrowing
+              requests, and reserve unavailable books. The system also provides
+              scheduling functionality for book pickup and return, allowing
+              users to organize their borrowing activities.
+            </p>
+            <p>
+              Librarians and administrators can manage book records, review
+              borrowing requests, monitor reservations, process returns, manage
+              fines, and generate reports. Through its role-based dashboards and
+              notification features, the system supports the daily operations of
+              the library.
+            </p>
+          </section>
+          <section id="problem" class="case__sec">
+            <h2>Problem Statement</h2>
+            <p>
+              Managing library resources and borrowing transactions can become
+              challenging when book availability, reservations, pickup
+              schedules, return deadlines, and user records are handled through
+              separate or manual processes.
+            </p>
+            <p>
+              Users may also experience difficulty determining whether books are
+              available, monitoring their borrowing activities, and remembering
+              scheduled return dates. Meanwhile, librarians need an organized
+              way to manage borrowing requests, reservations, overdue books,
+              fines, and library records.
+            </p>
+            <p>
+              The system addresses these concerns by providing a centralized
+              platform that organizes book information, automates reservation
+              queue notifications, supports scheduled transactions, and assists
+              library personnel in monitoring library activities.
+            </p>
+          </section>
+          <section id="objectives" class="case__sec">
+            <h2>Objectives</h2>
+            <p>
+              The main objective of the project is to develop an interactive
+              web-based library management system that simplifies book
+              borrowing, reservations, and return scheduling while improving the
+              organization of library operations.
+            </p>
+
+            <ul>
+              <li>
+                Provide a centralized catalog for browsing and viewing library
+                books and genres.
+              </li>
+              <li>
+                Allow students and staff to submit borrowing requests and
+                reserve unavailable books.
+              </li>
+              <li>
+                Provide scheduling functionality for book pickups and expected
+                return dates.
+              </li>
+              <li>Implement librarian approval for borrowing requests.</li>
+              <li>Organize multiple book reservations through a queue.</li>
+              <li>
+                Provide notifications for request updates, available
+                reservations, upcoming returns, and overdue books.
+              </li>
+              <li>
+                Implement borrowing limits, return deadlines, and library-based
+                fine management.
+              </li>
+              <li>
+                Provide role-based dashboards for students, staff, librarians,
+                and administrators.
+              </li>
+              <li>
+                Support library reporting, monitoring, and administrative
+                recordkeeping.
+              </li>
+              <li>
+                Maintain account security and protect restricted system
+                functions.
+              </li>
+            </ul>
+          </section>
+          <section id="stack" class="case__sec">
+            <h2>Technology Stack</h2>
+            <p>
+              The application was developed using frontend and backend web
+              technologies, with MySQL serving as its database. XAMPP was used
+              as the local development environment.
+            </p>
+
+            <ul>
+              <li>
+                <strong>HTML5:</strong> Structures the application's pages and
+                content.
+              </li>
+              <li>
+                <strong>CSS3:</strong> Handles the visual design, layouts, and
+                styling.
+              </li>
+              <li>
+                <strong>JavaScript:</strong> Implements interactive elements and
+                client-side functionality.
+              </li>
+              <li>
+                <strong>PHP:</strong> Handles server-side processing,
+                application logic, and database operations.
+              </li>
+              <li>
+                <strong>MySQL:</strong> Stores and manages user accounts, book
+                records, borrowing transactions, reservations, and related
+                library information.
+              </li>
+              <li>
+                <strong>XAMPP:</strong> Provides the local development
+                environment, including Apache and MySQL.
+              </li>
+            </ul>
+          </section>
+          <section id="features" class="case__sec">
+            <h2>Implemented Features</h2>
+
+            <h3>User Authentication and Management</h3>
+            <ul>
+              <li>Manual user registration and login.</li>
+              <li>Google Sign-Up and authentication.</li>
+              <li>Administrator-created user accounts.</li>
+              <li>Terms and Conditions acceptance during registration.</li>
+              <li>
+                Role-based access for students, staff, librarians, and
+                administrators.
+              </li>
+              <li>User profile management and profile picture updates.</li>
+              <li>Borrowing and reservation history.</li>
+            </ul>
+
+            <h3>Book Catalog Management</h3>
+            <ul>
+              <li>Add, view, edit, and delete book records.</li>
+              <li>Browse books from the library collection.</li>
+              <li>Browse different book genres and categories.</li>
+              <li>
+                View book details, including title, author, ISBN, publisher,
+                publication year, and book cover.
+              </li>
+              <li>Monitor the number of available copies.</li>
+            </ul>
+
+            <h3>Borrowing and Reservation Management</h3>
+            <ul>
+              <li>Submit book borrowing requests.</li>
+              <li>Reserve books that are currently unavailable.</li>
+              <li>Automatic reservation queue management.</li>
+              <li>
+                Notify the next user in the queue when a book becomes available.
+              </li>
+              <li>Librarian approval or rejection of borrowing requests.</li>
+              <li>Schedule book pickup dates.</li>
+              <li>Schedule expected book return dates.</li>
+              <li>Process returned books and update availability.</li>
+            </ul>
+
+            <h3>Borrowing Policies and Overdue Management</h3>
+            <ul>
+              <li>Maximum borrowing limit of five books per user.</li>
+              <li>Seven-day borrowing period.</li>
+              <li>Automatic overdue status tracking.</li>
+              <li>Upcoming return reminders and overdue notifications.</li>
+              <li>Borrowing restrictions for users with overdue books.</li>
+              <li>Fine management based on library policies.</li>
+              <li>Paid and unpaid fine tracking.</li>
+            </ul>
+
+            <h3>Dashboard and Notifications</h3>
+            <ul>
+              <li>Role-based dashboards for different user types.</li>
+              <li>Registered user and total book statistics.</li>
+              <li>Borrowed and available book statistics.</li>
+              <li>Pending borrowing request monitoring.</li>
+              <li>Overdue book and reservation statistics.</li>
+              <li>Fine and payment monitoring.</li>
+              <li>
+                Notifications for approvals, rejections, reservations, upcoming
+                returns, and overdue books.
+              </li>
+            </ul>
+
+            <h3>Reports and Administrative Management</h3>
+            <ul>
+              <li>Borrowing and returned book reports.</li>
+              <li>Overdue and reservation reports.</li>
+              <li>Fine and payment reports.</li>
+              <li>User activity reports.</li>
+              <li>Report printing and downloading.</li>
+              <li>Activity logs and administrative audit trails.</li>
+            </ul>
+
+            <h3>System Security</h3>
+            <ul>
+              <li>Password hashing.</li>
+              <li>Role-based access restrictions.</li>
+              <li>Protected librarian and administrator pages.</li>
+              <li>Session management and automatic logout.</li>
+              <li>Protection against unauthorized access.</li>
+            </ul>
+          </section>
+
+          <section id="gallery" class="case__sec">
+            <h2>Screenshots</h2>
+
+            <div class="viewer" data-viewer>
+              <ul class="viewer__data" hidden>
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/login.png"
+                  data-group="Login"
+                  data-caption="Book borrowing system login screen"
+                  data-w="1023"
+                  data-h="641"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/dashboard.png"
+                  data-group="Dashboard"
+                  data-caption="Main dashboard of the library management system"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/view-book.png"
+                  data-group="Book Catalog"
+                  data-caption="Book catalog displaying library book information"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/add-book.png"
+                  data-group="Book Management"
+                  data-caption="Interface for adding new books to the library catalog"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/profile.png"
+                  data-group="User Profile"
+                  data-caption="User profile and account information"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/about.png"
+                  data-group="About"
+                  data-caption="About page of the library application"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+
+                <li
+                  data-src="../assets/images/projects/book-borrowing-scheduler/screenshots/contact-us.png"
+                  data-group="Contact"
+                  data-caption="Contact information page of the library application"
+                  data-w="1366"
+                  data-h="768"
+                ></li>
+              </ul>
+
+              <noscript>
+                <img
+                  src="../assets/images/projects/book-borrowing-scheduler/login.png"
+                  alt="Book borrowing system login screen"
+                  width="1023"
+                  height="641"
+                />
+              </noscript>
+            </div>
+          </section>
+          <section id="architecture" class="case__sec">
+            <h2>Architecture or Workflow</h2>
+            <p>
+              The application follows a client-server architecture. The frontend
+              provides the user interface, while PHP processes application
+              requests and communicates with the MySQL database.
+            </p>
+
+            <h3>Application Architecture</h3>
+            <ol>
+              <li>
+                <strong>Frontend:</strong> HTML, CSS, and JavaScript provide the
+                interface and interactive elements.
+              </li>
+              <li>
+                <strong>Backend:</strong> PHP processes authentication,
+                borrowing requests, reservations, scheduling, and administrative
+                operations.
+              </li>
+              <li>
+                <strong>Database:</strong> MySQL stores user information, book
+                records, borrowing transactions, reservations, notifications,
+                and other system records.
+              </li>
+              <li>
+                <strong>Local Environment:</strong> XAMPP runs the application
+                locally through Apache and MySQL.
+              </li>
+            </ol>
+
+            <h3>Borrowing and Return Workflow</h3>
+            <ol>
+              <li>Users log in and browse the library catalog.</li>
+              <li>Users select a book and check its availability.</li>
+              <li>
+                Users submit a borrowing request or join a reservation queue
+                when the book is unavailable.
+              </li>
+              <li>
+                Librarians review borrowing requests and make approval
+                decisions.
+              </li>
+              <li>Approved users schedule and collect their books.</li>
+              <li>
+                Users follow the seven-day borrowing period and scheduled return
+                date.
+              </li>
+              <li>
+                Librarians process returned books and update their availability.
+              </li>
+              <li>
+                The next eligible reservation receives an availability
+                notification.
+              </li>
+            </ol>
+          </section>
+          <section id="challenges" class="case__sec">
+            <h2>Challenges and Solutions</h2>
+
+            <h3>Managing Multiple User Roles</h3>
+            <p>
+              Providing different functionalities for students, staff,
+              librarians, and administrators required organized authentication
+              and access control.
+            </p>
+            <p>
+              <strong>Solution:</strong> Role-based access control was
+              implemented to separate dashboards and restrict functionalities
+              according to assigned user roles.
+            </p>
+
+            <h3>Organizing Borrowing and Reservation Transactions</h3>
+            <p>
+              Managing borrowing requests, unavailable books, reservations, and
+              pickup schedules required a consistent transaction workflow.
+            </p>
+            <p>
+              <strong>Solution:</strong> The system introduced borrowing
+              approval and reservation queue functionality to organize book
+              requests and availability.
+            </p>
+
+            <h3>Monitoring Return Deadlines and Fines</h3>
+            <p>
+              Tracking borrowing periods, overdue books, and fine records
+              required accurate transaction monitoring.
+            </p>
+            <p>
+              <strong>Solution:</strong> The application includes return
+              scheduling, overdue notifications, borrowing restrictions, and
+              fine payment tracking.
+            </p>
+
+            <h3>Maintaining Organized Library Records</h3>
+            <p>
+              Managing book information, user records, borrowing transactions,
+              and administrative activities required centralized data
+              management.
+            </p>
+            <p>
+              <strong>Solution:</strong> MySQL was used to organize application
+              data, while reports and activity logs support monitoring and
+              recordkeeping.
+            </p>
+
+            <h3>Protecting User Accounts and System Functions</h3>
+            <p>
+              Different user roles require appropriate access restrictions to
+              protect library records and administrative functions.
+            </p>
+            <p>
+              <strong>Solution:</strong> Password hashing, protected pages,
+              role-based permissions, and session management were incorporated
+              into the application.
+            </p>
+          </section>
+          <section id="outcomes" class="case__sec">
+            <h2>Project Outcomes</h2>
+            <p>
+              The project resulted in an interactive web-based library
+              management application that brings book browsing, borrowing,
+              reservations, and return scheduling into one centralized platform.
+            </p>
+            <p>
+              It provides students and staff with convenient access to library
+              resources while giving librarians and administrators tools to
+              manage book records, borrowing transactions, reservations, overdue
+              books, fines, and administrative activities.
+            </p>
+            <p>
+              Through this project, practical experience was gained in frontend
+              and backend web development, database management, authentication,
+              role-based access control, transaction workflows, and the
+              development of information management systems.
+            </p>
+          </section>
+          <section id="links" class="case__sec">
+            <h2>Repository and Demo</h2>
+            <p>
+              The source code repository and live demonstration are not
+              currently available.
+            </p>
+          </section>
+          <nav class="pf-pager" aria-label="More projects">
+            <a href="grabs-and-bites.html"
+              ><span>← Previous project</span
+              ><strong>Grabs &amp; Bites</strong></a
+            ><a href="human-resource-management.html"
+              ><span>Next project →</span
+              ><strong>Human Resource Management System</strong></a
+            >
+          </nav>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="../index.html"
+              ><span class="brand__mark" aria-hidden="true">CD</span
+              ><span>My Portfolio</span></a
+            >
+            <p class="foot-name">Christian F. Dela Cruz</p>
+            <p>
+              BS Information Technology student at New Era University, exploring
+              technology and building digital experiences.
+            </p>
+          </div>
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../pages/about.html">About Me</a></li>
+              <li><a href="../pages/skills.html">Skills</a></li>
+              <li><a href="../pages/portfolio.html">Portfolio</a></li>
+              <li>
+                <a href="../publications/pks/index.html">PKS Publication</a>
+              </li>
+              <li><a href="../pages/blog.html">Technical Blog</a></li>
+              <li><a href="../pages/education.html">Education</a></li>
+              <li><a href="../pages/experience.html">Experience</a></li>
+              <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Connect</h2>
+            <p>Have a question about my work?</p>
+            <ul class="foot-social" hidden></ul>
+            <a class="btn btn--gradient" href="../pages/contact.html"
+              >Contact me <span class="arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="foot-base">
+          <p>© 2026 Christian F. Dela Cruz</p>
+          <a class="btn btn--outline" href="#main"
+            >Back to top <span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+    <a class="to-top" href="#main" hidden>Back to top</a>
+    <script src="../js/config.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

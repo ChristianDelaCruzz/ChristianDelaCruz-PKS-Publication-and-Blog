@@ -7,23 +7,14 @@
 
      email / linkedin / github / facebook   your public details
 
-     To make the form SEND messages, pick ONE service, create a free
-     account there, then set provider and formKey:
-
-       provider: 'formspree'   formKey: the form ID, the part after /f/
-                               in https://formspree.io/f/xxxxxxxx
-       provider: 'web3forms'   formKey: your Access Key (shown by the
-                               service after you enter your email)
-       provider: 'formsubmit'  formKey: the email address that should
-                               receive the messages (no account needed,
-                               but that address becomes visible in the
-                               page source)
+     Form delivery (current setup: FormSubmit)
+       provider: 'formsubmit'  formKey: the email address that receives
+                               messages. Activation is required the first
+                               time: FormSubmit emails that address a
+                               confirmation link to click.
 
      These values are PUBLIC by design and safe in frontend code.
      Never put a password or a private/secret key here.
-
-     Using another service? Leave provider empty and put its full
-     https:// endpoint in formEndpoint instead.
      ================================================================ */
   var CONTACT = {
     email: "christian.delacruz201@gmail.com",
@@ -33,9 +24,16 @@
     provider: "formsubmit",
     formKey: "christian.delacruz201@gmail.com",
     formEndpoint: "",
+    // EmailJS (optional, for the branded HTML email). Set provider to "emailjs"
+    // and fill these in from your EmailJS dashboard. All three are public values.
+    serviceId: "",
+    templateId: "",
+    publicKey: "",
   };
 
   var LIMITS = { name: 80, email: 120, subject: 120, message: 1000 };
+  var REQUEST_TIMEOUT_MS = 20000;
+  var DEFAULT_EMAIL_SUBJECT = "New Contact Inquiry — PKS Portfolio";
 
   function webUrl(v) {
     v = String(v || "").trim();
@@ -51,34 +49,69 @@
   function isEmail(v) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(v || "").trim());
   }
+  /* Email subject line, per the brief */
+  function emailSubject(subject) {
+    var s = String(subject || "").trim();
+    return s ? "New Contact Inquiry: " + s : DEFAULT_EMAIL_SUBJECT;
+  }
+  /* Readable submission time in the Philippines */
+  function stamp() {
+    try {
+      return new Date().toLocaleString("en-PH", {
+        timeZone: "Asia/Manila",
+        dateStyle: "medium",
+        timeStyle: "short",
+      });
+    } catch (e) {
+      return new Date().toString();
+    }
+  }
 
   /* Where the form is sent. Returns null when nothing is configured. */
   function destination() {
+    var ejs = CONTACT;
+    if (
+      String(CONTACT.provider || "")
+        .toLowerCase()
+        .trim() === "emailjs" &&
+      ejs.serviceId &&
+      ejs.templateId &&
+      ejs.publicKey
+    ) {
+      return {
+        url: "https://api.emailjs.com/api/v1.0/email/send",
+        body: function (d, base) {
+          return {
+            service_id: String(ejs.serviceId).trim(),
+            template_id: String(ejs.templateId).trim(),
+            user_id: String(ejs.publicKey).trim(),
+            template_params: {
+              name: base.name,
+              email: base.email,
+              subject: base.subject,
+              message: base.message,
+              submitted_at: base.submitted_at,
+              reply_to: base.email,
+              email_subject: emailSubject(d.subject),
+            },
+          };
+        },
+      };
+    }
     var key = String(CONTACT.formKey || "").trim();
     var provider = String(CONTACT.provider || "")
       .toLowerCase()
       .trim();
-    if (provider === "formspree" && /^[A-Za-z0-9]+$/.test(key)) {
-      return {
-        url: "https://formspree.io/f/" + key,
-        extra: function () {
-          return {};
-        },
-      };
-    }
-    if (provider === "web3forms" && /^[A-Za-z0-9-]+$/.test(key)) {
-      return {
-        url: "https://api.web3forms.com/submit",
-        extra: function () {
-          return { access_key: key, from_name: "Portfolio contact form" };
-        },
-      };
-    }
     if (provider === "formsubmit" && isEmail(key)) {
       return {
         url: "https://formsubmit.co/ajax/" + key,
-        extra: function (d) {
-          return { _subject: d.subject, _captcha: "false" };
+        body: function (d, base) {
+          return Object.assign(base, {
+            _subject: emailSubject(d.subject),
+            _replyto: d.email,
+            _template: "table",
+            _captcha: "false",
+          });
         },
       };
     }
@@ -86,8 +119,8 @@
     if (/^https:\/\//i.test(custom))
       return {
         url: custom,
-        extra: function () {
-          return {};
+        body: function (d, base) {
+          return base;
         },
       };
     return null;
@@ -111,7 +144,7 @@
       href = webUrl(CONTACT[key]);
       shown = href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
     }
-    if (!href) return; // stays as a clear "Not yet added" placeholder
+    if (!href) return;
     link.href = href;
     link.removeAttribute("aria-disabled");
     if (key !== "email") {
@@ -177,22 +210,34 @@
 
   if (notice) notice.hidden = !!dest;
 
+  /* Only what is genuinely needed is required. Subject is optional. */
   function check(f) {
     var v = f.el.value.trim();
     if (f.name === "name") {
       if (!v) return "Please enter your name.";
-      if (v.length < 2) return "Your name should be at least 2 characters.";
+      if (v.length > LIMITS.name)
+        return "Please keep your name under " + LIMITS.name + " characters.";
     } else if (f.name === "email") {
       if (!v) return "Please enter your email address.";
       if (!isEmail(v))
         return "Please enter a valid email address, such as name@example.com.";
+      if (v.length > LIMITS.email)
+        return (
+          "Please keep your email address under " +
+          LIMITS.email +
+          " characters."
+        );
     } else if (f.name === "subject") {
-      if (!v) return "Please add a subject.";
-      if (v.length < 3) return "The subject should be at least 3 characters.";
+      if (v.length > LIMITS.subject)
+        return (
+          "Please keep the subject under " + LIMITS.subject + " characters."
+        );
     } else if (f.name === "message") {
       if (!v) return "Please write a message.";
-      if (v.length < 10)
-        return "Your message should be at least 10 characters.";
+      if (v.length > LIMITS.message)
+        return (
+          "Please keep your message under " + LIMITS.message + " characters."
+        );
     }
     return "";
   }
@@ -204,8 +249,8 @@
     return !msg;
   }
   function updateCount() {
-    var n = form.elements.message.value.length;
-    counter.textContent = n + " / " + LIMITS.message;
+    counter.textContent =
+      form.elements.message.value.length + " / " + LIMITS.message;
   }
   function say(kind, html) {
     status.className = "ct-status is-on is-" + kind;
@@ -234,6 +279,15 @@
       }[c];
     });
   }
+  function resetForm() {
+    form.reset();
+    fields.forEach(function (f) {
+      f.touched = false;
+      f.err.textContent = "";
+      f.el.removeAttribute("aria-invalid");
+    });
+    updateCount();
+  }
 
   fields.forEach(function (f) {
     f.el.addEventListener("blur", function () {
@@ -249,8 +303,8 @@
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    if (busy) return;
-    if (form.elements._gotcha && form.elements._gotcha.value) return; // spam bot: do nothing
+    if (busy) return; // prevents duplicate submissions while a request is running
+    if (form.elements._gotcha && form.elements._gotcha.value) return; // honeypot: ignore bots
     clearStatus();
 
     var firstBad = null;
@@ -271,7 +325,6 @@
       message: form.elements.message.value.trim(),
     };
 
-    // No delivery service connected: say so honestly. Never pretend a message was sent.
     if (!dest) {
       var html =
         "This form is not connected to a delivery service yet, so nothing was sent.";
@@ -280,7 +333,7 @@
           "mailto:" +
           email +
           "?subject=" +
-          encodeURIComponent(data.subject) +
+          encodeURIComponent(emailSubject(data.subject)) +
           "&body=" +
           encodeURIComponent(
             data.message + "\n\n" + data.name + "\n" + data.email,
@@ -296,7 +349,21 @@
 
     setBusy(true);
     say("info", "Sending your message…");
-    var payload = Object.assign({}, data, dest.extra(data));
+
+    var payload = dest.body(data, {
+      name: data.name,
+      email: data.email,
+      subject: data.subject || "No subject provided",
+      message: data.message,
+      submitted_at: stamp(),
+    });
+
+    var ctrl =
+      typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = setTimeout(function () {
+      if (ctrl) ctrl.abort();
+    }, REQUEST_TIMEOUT_MS);
+
     fetch(dest.url, {
       method: "POST",
       headers: {
@@ -304,6 +371,7 @@
         "Content-Type": "application/json",
       },
       body: JSON.stringify(payload),
+      signal: ctrl ? ctrl.signal : undefined,
     })
       .then(function (res) {
         return res
@@ -314,14 +382,8 @@
           .then(function (j) {
             var rejected = j && (j.success === false || j.success === "false");
             if (res.ok && !rejected) {
-              say("success", "Thank you. Your message was sent.");
-              form.reset();
-              fields.forEach(function (f) {
-                f.touched = false;
-                f.err.textContent = "";
-                f.el.removeAttribute("aria-invalid");
-              });
-              updateCount();
+              say("success", "Thank you. Your message has been sent.");
+              resetForm(); // only cleared after confirmed delivery
               return;
             }
             var detail =
@@ -342,14 +404,22 @@
             );
           });
       })
-      .catch(function () {
-        say(
-          "error",
-          "Your message could not be sent. Please check your connection and try again.",
-        );
+      .catch(function (err) {
+        if (err && err.name === "AbortError") {
+          say(
+            "error",
+            "The request took too long. Please check your connection and try again.",
+          );
+        } else {
+          say(
+            "error",
+            "Your message could not be sent. Please check your connection and try again.",
+          );
+        }
       })
       .then(function () {
-        setBusy(false);
+        clearTimeout(timer);
+        setBusy(false); // button restored after the request finishes
       });
   });
 })();
